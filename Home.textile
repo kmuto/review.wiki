@@ -4,3 +4,11 @@ h3. doc
 
 * [[format.txt]]
 * [[format_idg.txt]]
+
+h3. TODO
+
+ * (global) support nested blocks
+ * (global) support nested inline tags
+ * (global) enable to pass parameters by YAML also 
+ * (epub) build toc
+ * (epub) support post-hook
