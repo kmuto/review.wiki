@@ -2,7 +2,7 @@ Welcome to the review wiki!
 
 h3. list (メーリングリスト)
 
-* [[review-list]]
+* [[ReVIEW list]]
 
 h3. doc
 
