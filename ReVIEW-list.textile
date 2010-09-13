@@ -1,0 +1,76 @@
+* ReVIEWメーリングリスト
+
+拡張可能な簡易タグフォーマットからHTMLやXML、LaTeXなどに変換できるソフトウェア「ReVIEW」のメーリングリストです。
+
+** 参加資格
+開発者、執筆者、編集者、DTPオペレータ、その他ReVIEWに興味を持っている方ならどなたでもご参加いただけます。
+
+** 言語
+以下のいずれでも。
+
+- 日本語
+- 英語
+- Ruby
+
+** 参加方法
+{{{
+To: review@qwik.jp
+Cc: kmuto at debian.org
+
+何か本文に内容
+}}}
+
+でメールを送ると登録できます(atは@に変更してください)。解除するには空メールをreview@qwik.jpに送ります。
+qwikの性質上、本メーリングリストでCc:を使ってほかの人（やほかのメーリングリスト）を入れるとその人を登録してしまうので、注意してください。
+
+** ReVIEWの取得方法
+ReVIEWのソースコードはgithub.comで管理しています。
+
+"http://github.com/kmuto/review":http://github.com/kmuto/review をご覧ください。
+
+- git: git://github.com/kmuto/review.git
+- SVN: https://kmuto.jp/svn/review/trunk
+
+** qwikWeb
+詳しくは、"qwikWeb":http://qwik.jp/ ホームページをご覧ください。
+
+* ReVIEW list (English)
+
+Here is a introduction of the list of ''ReVIEW''. ReVIEW is converter to HTML, XML, LaTeX from extensible simplified tagged document.
+
+** Who can join?
+Anyone who has a interest for ReVIEW, like developers, authors, editors, DTP operators, and so on.
+
+** Language
+Any of 
+
+- Japanese
+- English
+- Ruby
+
+** How to subscribe?
+Send a mail like (replace at by @):
+
+{{{
+To: review@qwik.jp
+Cc: kmuto at debian.org
+
+...Something in context...
+}}}
+
+If you'd like to unsubscribe, send an empty message to review@qwik.jp.
+
+Be careful to add someone in discussions by Cc:.
+Because of the implementation of qwik, it means you'll regist whom in this list.
+
+
+** How to get ReVIEW?
+ReVIEW source code is managed at github.com. 
+
+Please see "http://github.com/kmuto/review":http://github.com/kmuto/review for details.
+
+- git: git://github.com/kmuto/review.git
+- SVN: https://kmuto.jp/svn/review/trunk
+
+** About qwikWeb
+Please see "qwikWeb":http://qwik.jp/ for details.
