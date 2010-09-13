@@ -11,3 +11,48 @@ h3. TODO
  * (global) support nested inline tags
  * (global) enable to pass parameters by YAML also 
  * (epub) support post-hook
+
+h2. Core op (must be supported)
+
+These operators must be supported on epub builder and idgxml builder.
+
+ * paragraph
+ * headline 1-5 (=, ==, ===, ====, and =====)
+ * column  (=====[column])
+ * itemized list (*)
+ * ordered list (1., 2., 3., ...) 
+ * code list with caption (//list, @<list>) and without caption (//emlist)
+ * command line code list (//cmd)
+ * figures (//image, @<img>)
+ * table (//table, @<table>)
+ * quotation (//quote)
+ * footnote (//footnote, @<fn>)
+ * non indent paragraph (//noindent)
+ * bold (@<b>)
+ * keyword (@<kw>)
+ * ruby (@<ruby>)  *isn't program language
+ * italic (@<i>)
+ * typewriter (@<tt>)
+ * underline (@<u>)
+ * hyperlink (@<href>, //label)
+
+h2. Optional op (needs brush up)
+ * source list (//source)
+ * numbered code list (//listnum)
+ * quoted source code (@<code>)
+ * syntax code list (//box, //insn)
+ * Bibliography (//bibpaper, @<bib>)
+ * lead paragraph (//lead, //read)
+ * forced line/page break (//linebreak, //pagebreak)
+ * comment (//comment)
+ * mask (@<ami>)
+ * non numbered headline ([nonum])
+ * right indentation (//flushright)
+ * note, memo, hint, reference, information, planning, best practice... (//note, //memo, //tip, //info, //planning, //best, //important, //security, //caution, //expert, //notice, //point, //shoot, //term, //link, //practice, //reference)
+ * inline image (@<icon>)
+ * figures without caption (//indepimage)
+ * cross-reference (//label, @<labelref>)
+ * keytop (@<keytop>)
+ * pop-up message (@<balloon>)
+ * Unicode character (@<uchar>)
+ * table width (//tsize)
