@@ -2,7 +2,7 @@ Welcome to the review wiki!
 
 h3. list (メーリングリスト)
 
-* http://qwik.jp/review
+* "http://qwik.jp/review":http://qwik.jp/review
 
 h3. doc
 
