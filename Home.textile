@@ -4,4 +4,3 @@ h3. doc
 
 * [[format.txt]]
 * [[format_idg.txt]]
-* [[format_sjis.txt]]
