@@ -18,6 +18,8 @@ h3. TODO
  * doc/下のドキュメントの統一
  * Windowsでの検証。Cygwin?
  * 各コマンドオプションの整理。動かないもの。review-index --html、review-check -s。
+ * review-checkdepって何に使うんだろ…
+ * review-epubmakerにオプション説明。少なくとも--helpは必要だ
  * 節の参照、別ファイルの図表リストへの参照機能
  * 英語/その他の言語への対応。段落処理を考えないといけない
  * gem版1.0リリース
