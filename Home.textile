@@ -11,7 +11,15 @@ h3. doc
 
 h3. TODO
 
- * (global) support nested blocks
- * (global) support nested inline tags
- * (global) enable to pass parameters by YAML also 
- * (epub) support post-hook
+ * ネストされたブロック
+ * オプションパラメータもYAMLで指定できるようにしたい
+ * hdnumberingmodeって実はもういらない？
+ * コードが汚いのでいろいろリファクタリング。idgxmlあたりは昔作ったものなので特にひどい。正規表現やコード規約も綺麗にしたい
+ * doc/下のドキュメントの統一
+ * Windowsでの検証。Cygwin?
+ * 各コマンドオプションの整理。review-index --htmlが動かないっぽい？
+ * 節の参照、別ファイルの図表リストへの参照機能
+ * 英語/その他の言語への対応。段落処理を考えないといけない
+ * gem版1.0リリース
+ * ガイドブック制作・販売
+ * IDGXMLビルダの部対応
