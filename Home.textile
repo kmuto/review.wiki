@@ -17,7 +17,7 @@ h3. TODO
  * numberlessimageの結果がおかしくなった。これはキャプションのみで番号ナシにしたいのかな
  * コードが汚いのでいろいろリファクタリング。正規表現やコード規約も綺麗にしたい
  * doc/下のドキュメントの統一
- * Windowsでの検証。Cygwin?
+ * Windowsでの検証。Cygwin? →DONE。ちゃんと動いた
  * 各コマンドオプションの整理。動かないもの。review-index --html、review-check -s。
  * review-checkdepって何に使うんだろ…
  * review-epubmakerにオプション説明。少なくとも--helpは必要だ
