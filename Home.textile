@@ -31,3 +31,4 @@ h3. TODO
  * ガイドブック制作・販売
  * IDGXMLビルダの部対応
  * LATEXBuilderのicon対応
+ * flishright、noindentがHTMLBuilderで対応がおかしい。右寄せはスタイルでやらせるべき？
