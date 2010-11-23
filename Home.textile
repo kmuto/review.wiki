@@ -30,5 +30,5 @@ h3. TODO
  * gem版1.0リリース
  * ガイドブック制作・販売
  * IDGXMLビルダの部対応
- * LATEXBuilderのicon対応
+ * [- LATEXBuilderのicon対応 -] 対応済
  * flishright、noindentがHTMLBuilderで対応がおかしい。右寄せはスタイルでやらせるべき？
