@@ -36,6 +36,7 @@ h3. TODO
  * [-LATEXBuilderのicon対応-] 対応済
  * flishright、noindentがHTMLBuilderで対応がおかしい。右寄せはスタイルでやらせるべき？ →pタグでやろう。noindentはclass。sample.cssに何かかいておく
  * [-review-pdfbuilderで使っているマクロ群を精査。環境整備がけっこう難しい。DebianのTeX環境がイケてないせいもあるが-] →済み。スタイルが整理された。ptexlive2009以上を推奨
+ * [-setup.rb-削除-] 削除した
 
 
  * 1ファイルに複数クラスが入っていて分かりにくいので分割したい(lib/review/book.rb,lib/review/index.rb) →post1.0
