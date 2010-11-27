@@ -21,18 +21,13 @@ h3. TODO
  * IDGXMLビルダの部対応 →partの対応自体がよくわからん。PARTに部名を書く
  * サンプルブックがほしい。何かいいドキュメントはないか？ ひととおり書式が入ってるもの →可能なら1.0で。
  * flishright、noindentがHTMLBuilderで対応がおかしい。右寄せはスタイルでやらせるべき？ →pタグでやろう。noindentはclass。sample.cssに何かかいておく
- * 改行と改ページはどうする？(コマンド、インライン) →改行は@＜br＞{} OK。//linebreakは廃止。改ページは実質LATEXくらいしか使えない？
  * ttでも横幅をはみ出したときにどうするか問題。texで折り返しが難しそう→ボックスになっちゃう。LATEXだと版面からはみ出る。マクロが何かある?(http://programming.itags.org/tex/132175/)
  * 箇条書き(ol、ul)と定義リストの文法を何とかしたい(ゆるくする？) →むしろ定義リストの先頭に\s+を入れる
  * //sourceと//list、//emlistの使い分け->//sourceは採番しない//list、という位置づけ、と思ったら//emlistでもキャプションは付けられる。でもタグ名としては別の物を用意する（何かのフック？　実装は今のところは同じ見た目になってもよい）
- * @kwの使い方→太字になる・括弧書きが後ろにつくくらいでよいことにする
- * @emと@bの使い分け→挙動は同じでもよい（HTMLではem要素、b要素にそれぞれマッピング）
- * bin/以下の整理（*maker以外はreview-compile、review-index、review-preproc、review-volはサポート）
  * 用語の整理→インライン以外は何でもタグと言うことにする？ format.rdocを整理してそれを基本にする
- * 文字コード→基本はサポートする方向で。要リファクタリング？
  * //tsize →HTMLでは無視、LaTeXでは頑張る
  * 画像の大きさ、拡大縮小を指定する方法 →scaleは基本にするけど、scale以外も入れられる記法を考える
- * エラーの名前が微妙→KeyErrorは名前を変える
+ * エラーの名前が微妙→KeyErrorは名前を変える（Ruby1.9の組み込みエラーとかぶっているため）
 
 
 h4. post 1.0
@@ -50,7 +45,8 @@ h4. post 1.0
  * 1ファイルに複数クラスが入っていて分かりにくいので分割したい(lib/review/book.rb,lib/review/index.rb) →post1.0
  * review-*makerの整理→post 1.0
  * ReVIEW2→名前というか呼び方を考えたい。いわゆる「レビュー」とかぶらないように。post1.0
-
+* 文字コード変換→基本はサポートする方向で、おかしいところがあったら直す。要リファクタリング
+ 
 h3. DONE
 
 * [-PARAMS削除しよう。-]→削除した。手元にある限りでは使ってない。
@@ -60,4 +56,8 @@ h3. DONE
  * [-LATEXBuilderのicon対応-] 対応済
  * [-review-pdfbuilderで使っているマクロ群を精査。環境整備がけっこう難しい。DebianのTeX環境がイケてないせいもあるが-] →済み。スタイルが整理された。ptexlive2009以上を推奨
  * [-setup.rb-削除-] 削除した
-
+* @kwの使い方→太字になる・括弧書きが後ろにつくくらいでよいことにする
+ * 改行と改ページはどうする？(コマンド、インライン) →改行は@＜br＞{} OK。//linebreakは廃止。改ページは実質LATEX専用にする。
+ * @emと@bの使い分け→挙動は同じでもよい（HTMLではem要素、b要素にそれぞれマッピング）
+ * bin/以下の整理（*maker以外はreview-compile、review-index、review-preproc、review-volはサポート、review-check、review-checkdep、review-validateは試験的な位置づけにする）
+ 
