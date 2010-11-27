@@ -18,7 +18,6 @@ h3. TODO
  * IDGXMLビルダの部対応 →partの対応自体がよくわからん。PARTに部名を書く
  * サンプルブックがほしい。何かいいドキュメントはないか？ ひととおり書式が入ってるもの →可能なら1.0で。
  * ttでも横幅をはみ出したときにどうするか問題。texで折り返しが難しそう→ボックスになっちゃう。LATEXだと版面からはみ出る。マクロが何かある?(http://programming.itags.org/tex/132175/)
- * 箇条書き(ol、ul)と定義リストの文法を何とかしたい(ゆるくする？) →むしろ定義リストの先頭に\s+を入れる
  * //sourceと//list、//emlistの使い分け->//sourceは採番しない//list、という位置づけ、と思ったら//emlistでもキャプションは付けられる。でもタグ名としては別の物を用意する（何かのフック？　実装は今のところは同じ見た目になってもよい）
  * 用語の整理→インライン以外は何でもタグと言うことにする？ format.rdocを整理してそれを基本にする
  * //tsize →HTMLでは無視、LaTeXでは頑張る
@@ -61,5 +60,5 @@ h3. DONE
  * 各コマンドオプションの整理。動かないもの。review-index --html、review-check -s。→直したいけど1.0ではとりあえずオプションリストから消す→OptionParserで消せないので、（deprecated)をhelpに入れた
  * review-preprocの--finalは最近の//memo等段落処理に対応していない気分。まぁ--finalごといらない気もするが… →--finalをオプションから消す →同上。(deprecated)をhelpに入れた
  * [-flishright、noindentがHTMLBuilderで対応がおかしい。右寄せはスタイルでやらせるべき？-] →pタグでやろう。noindent、flushrightはclassにした。sample.cssも修正。flushrightの挙動は--deprecated-blocklinesで戻すこと可能
- 
- 
+ * [-箇条書き(ol、ul)と定義リストの文法を何とかしたい(ゆるくする？) →むしろ定義リストの先頭に\s+を入れる-] →:の頭の\s*を許容するようにした
+
