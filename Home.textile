@@ -18,10 +18,12 @@ h3. TODO
  * コードが汚いのでいろいろリファクタリング。正規表現やコード規約も綺麗にしたい →post 1.0
  * doc/下のドキュメントの統一 →sjisとかいらんかも。rdocかreだけにする？ →  rdocをセントラル。format_idg.txtの大部分をマージ。*.re, sjis, format.txtとか削除。可能なら1.0で入れておきたい
  * [-Windowsでの検証。Cygwin-] DONE。ちゃんと動いた
- * 各コマンドオプションの整理。動かないもの。review-index --html、review-check -s。
- * review-checkdepって何に使うんだろ…
- * review-epubmakerにオプション説明。少なくとも--helpは必要だ
- * review-preprocの--finalは最近の//memo等段落処理に対応していない気分。まぁ--finalごといらない気もするが…
+ * 各コマンドオプションの整理。動かないもの。review-index --html、review-check -s。→直したいけど1.0ではとりあえずオプションリストから消す
+ * review-checkdepって何に使うんだろ… requireとprovideで用語を説明しているかを調べられる。全部見るように変えられれば？rakefileにしちゃう？ 対処post 1.0
+ * review-epubmakerにオプション説明。少なくとも--helpは必要だ。→1.0ヘルプ作る
+ * コラムの末尾を示す方法がほしい →ネスティングの話？ 擬似みだしで後で消すとか。ネスティングpost 1.0
+ * 箇条書きの入れ子 → post1.0。はやめにほしい
+ * review-preprocの--finalは最近の//memo等段落処理に対応していない気分。まぁ--finalごといらない気もするが… →--finalをオプションから消す
  * review-validateがだいぶ適当（役にはたつけど）なので、もっとパワーアップさせたい。特にインライン中インラインはコンパイラを止める原因なので、ちゃんと探すようにしたい
  * review-volとreview-indexがかなりかぶってる。review-volではページの大きさに基づいてページ数の目測ができるけど、あまり正確でない。ページの情報も増やしたい。指定方法も明示したい。
  * nocode_file、index_fileってなんだ。
