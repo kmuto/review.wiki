@@ -12,9 +12,7 @@ h3. doc
 h3. TODO
 
  * doc/下のドキュメントの統一 →sjisとかいらんかも。rdocかreだけにする？ →  rdocをセントラル。format_idg.txtの大部分をマージ。*.re, sjis, format.txtとか削除。可能なら1.0で入れておきたい
- * 各コマンドオプションの整理。動かないもの。review-index --html、review-check -s。→直したいけど1.0ではとりあえずオプションリストから消す
  * [-review-epubmakerにオプション説明。少なくとも--helpは必要だ。→1.0ヘルプ作る-] →指定しなかった場合に表示するだけ
- * review-preprocの--finalは最近の//memo等段落処理に対応していない気分。まぁ--finalごといらない気もするが… →--finalをオプションから消す
  * gem版1.0リリース →仕様FIXが必要。生きてるコマンドとオプションを確認
  * ガイドブック制作・販売 →kmuto作成中。高橋さんに見てもらう
  * IDGXMLビルダの部対応 →partの対応自体がよくわからん。PARTに部名を書く
@@ -61,4 +59,7 @@ h3. DONE
  * bin/以下の整理（*maker以外はreview-compile、review-index、review-preproc、review-volはサポート、review-check、review-checkdep、review-validateは試験的な位置づけにする）
  * [-nocode_file、index_fileってなんだ。-]→捨てた
  * [-別ファイルの図表リストへの参照機能-] →kdmsnrさんが実装した。「CHAP|ID」の書式でlist, img, tableから呼び出せる
+ * 各コマンドオプションの整理。動かないもの。review-index --html、review-check -s。→直したいけど1.0ではとりあえずオプションリストから消す→OptionParserで消せないので、（deprecated)をhelpに入れた
+ * review-preprocの--finalは最近の//memo等段落処理に対応していない気分。まぁ--finalごといらない気もするが… →--finalをオプションから消す →同上。(deprecated)をhelpに入れた
+
  
