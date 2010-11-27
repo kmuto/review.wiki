@@ -29,9 +29,10 @@ h3. TODO
  * nocode_file、index_fileってなんだ。→捨てる
  * 節の参照、別ファイルの図表リストへの参照機能 →post 1.0？ （@<img>{foo|ID} @<hd>）早めに対応したい
  * 英語/その他の言語への対応。段落処理を考えないといけない。→post1.0。長期計画で
- * gem版1.0リリース
- * ガイドブック制作・販売
- * IDGXMLビルダの部対応
+ * gem版1.0リリース →仕様FIXが必要。生きてるコマンドとオプションを確認
+ * ガイドブック制作・販売 →kmuto作成中。高橋さんに見てもらう
+ * IDGXMLビルダの部対応 →partの対応自体がよくわからん。PARTに部名を書く
+ * サンプルブックがほしい。何かいいドキュメントはないか？ ひととおり書式が入ってるもの →可能なら1.0で。
  * [-LATEXBuilderのicon対応-] 対応済
- * flishright、noindentがHTMLBuilderで対応がおかしい。右寄せはスタイルでやらせるべき？
+ * flishright、noindentがHTMLBuilderで対応がおかしい。右寄せはスタイルでやらせるべき？ →pタグでやろう。noindentはclass。sample.cssに何かかいておく
  * review-pdfbuilderで使っているマクロ群を精査。環境整備がけっこう難しい。DebianのTeX環境がイケてないせいもあるが
