@@ -21,7 +21,7 @@ h3. TODO
  * [-Windowsでの検証。Cygwin-] DONE。ちゃんと動いた
  * 各コマンドオプションの整理。動かないもの。review-index --html、review-check -s。→直したいけど1.0ではとりあえずオプションリストから消す
  * review-checkdepって何に使うんだろ… requireとprovideで用語を説明しているかを調べられる。全部見るように変えられれば？rakefileにしちゃう？ 対処post 1.0
- * review-epubmakerにオプション説明。少なくとも--helpは必要だ。→1.0ヘルプ作る
+ * [-review-epubmakerにオプション説明。少なくとも--helpは必要だ。→1.0ヘルプ作る-] →指定しなかった場合に表示するだけ
  * コラムの末尾を示す方法がほしい →ネスティングの話？ 擬似みだしで後で消すとか。ネスティングpost 1.0
  * 箇条書きの入れ子 → post1.0。はやめにほしい
  * review-preprocの--finalは最近の//memo等段落処理に対応していない気分。まぁ--finalごといらない気もするが… →--finalをオプションから消す
