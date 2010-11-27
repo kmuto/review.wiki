@@ -12,8 +12,9 @@ h3. doc
 h3. TODO
 
  * ネストされたブロック →post 1.0
- * オプションパラメータもYAMLで指定できるようにしたい →PARAMS削除しよう。yamlでオプションをやるのはpost 1.0。
- * hdnumberingmodeって実はもういらない？ →オプションの表示からは消す。nariさんに聞く? deprecated。
+ * オプションパラメータもYAMLで指定できるようにしたい →yamlでオプションをやるのはpost 1.0。
+ * [-PARAMS削除しよう。-]→削除した。手元にある限りでは使ってない。
+* hdnumberingmodeって実はもういらない？ →オプションの表示からは消す。nariさんに聞く? deprecated。
  * numberlessimageの結果がおかしくなった。これはキャプションのみで番号ナシにしたいのかな。→indepimageに統合。1.0。
  * コードが汚いのでいろいろリファクタリング。正規表現やコード規約も綺麗にしたい →post 1.0
  * doc/下のドキュメントの統一 →sjisとかいらんかも。rdocかreだけにする？ →  rdocをセントラル。format_idg.txtの大部分をマージ。*.re, sjis, format.txtとか削除。可能なら1.0で入れておきたい
