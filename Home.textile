@@ -35,4 +35,4 @@ h3. TODO
  * サンプルブックがほしい。何かいいドキュメントはないか？ ひととおり書式が入ってるもの →可能なら1.0で。
  * [-LATEXBuilderのicon対応-] 対応済
  * flishright、noindentがHTMLBuilderで対応がおかしい。右寄せはスタイルでやらせるべき？ →pタグでやろう。noindentはclass。sample.cssに何かかいておく
- * review-pdfbuilderで使っているマクロ群を精査。環境整備がけっこう難しい。DebianのTeX環境がイケてないせいもあるが
+ * [-review-pdfbuilderで使っているマクロ群を精査。環境整備がけっこう難しい。DebianのTeX環境がイケてないせいもあるが-] →済み。スタイルが整理された。ptexlive2009以上を推奨
