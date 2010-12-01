@@ -32,3 +32,27 @@
 * (TOPBuilder記法？) ※ほぼプレインテキスト化したい場合の形式。HTML/IDGXMLに遅れてのサポート
 * (EWB記法←サポートする・できる？) ←捨てよう
 
+== 利用できるタグ記法
+
+全フォーマットで原則サポートしている（べき）基本記法と、それ以外の拡張記法に分ける。
+基本はHTMLBuilder、IDGXMLBuider、LATEXBuilderで動作するようにする（少なくともエラーは起きないようにする）。
+
+=== 基本
+
+* =〜=====
+* 、1.、:
+* lead(read)
+* list
+* emlist
+* cmd
+* table
+* quote
+* image
+* footnote
+* flushright
+* source
+* listnum
+* emlistnum
+
+* =[nonum]〜=====[nonum] 番号が標準で付くレベルでの番号なし見出し
+* raw
