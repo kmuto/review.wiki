@@ -12,6 +12,7 @@ h3. doc
 h3. TODO
 
  * gem版1.0リリース
+ * QUICKSTART.rdocまたはUSAGE.rdocに相当するものが必要。基本的にformat.rdocなどを見てもらうという前提で、セットアップ、ディレクトリ構成、review-compile、review2〜、review-preproc、review-pdfmaker、review-epubmakerをごく簡単に説明する。
  * ガイドブック制作・販売 →kmuto作成中。高橋さんに見てもらう
  * IDGXMLビルダの部対応 →partの対応自体がよくわからん。PARTに部名を書く
  * サンプルブックがほしい。何かいいドキュメントはないか？ ひととおり書式が入ってるもの →可能なら1.0で。
