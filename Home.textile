@@ -7,6 +7,7 @@ h3. list (メーリングリスト)
 h3. doc
 
 * [[format.rdoc|https://github.com/kmuto/review/blob/master/doc/format.rdoc]]
+* [[format.rdoc|https://github.com/kmuto/review/blob/master/doc/quickstart.rdoc]]
 * [[note for ReVIEW format spec]]
 
 h3. TODO
