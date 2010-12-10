@@ -37,7 +37,8 @@ h4. post 1.0
  * //tsize →HTMLでは無視、LaTeXでは頑張る
  * [-review-epubmakerにオプション説明。少なくとも--helpは必要だ。→1.0ヘルプ作る-] →指定しなかった場合に表示するだけ
  * エラーの名前が微妙→KeyErrorは名前を変える（Ruby1.9の組み込みエラーとかぶっているため）
-
+* #@maplines の導入。
+* review-*makerにプリプロセッサの実行を追加。 
  
 h3. DONE
 
