@@ -23,7 +23,6 @@ h4. post 1.0
  * オプションパラメータもYAMLで指定できるようにしたい →yamlでオプションをやるのはpost 1.0。
  * コードが汚いのでいろいろリファクタリング。正規表現やコード規約も綺麗にしたい →post 1.0
  * review-checkdepって何に使うんだろ… requireとprovideで用語を説明しているかを調べられる。全部見るように変えられれば？rakefileにしちゃう？ 対処post 1.0
- * コラムの末尾を示す方法がほしい →ネスティングの話？ 擬似みだしで後で消すとか。ネスティングpost 1.0
  * 箇条書きの入れ子 → post1.0。はやめにほしい
  * review-validateがだいぶ適当（役にはたつけど）なので、もっとパワーアップさせたい。特にインライン中インラインはコンパイラを止める原因なので、ちゃんと探すようにしたい →post1.0
  * review-volとreview-indexがかなりかぶってる。review-volではページの大きさに基づいてページ数の目測ができるけど、あまり正確でない。ページの情報も増やしたい。指定方法も明示したい。→ review-indexが標準入力じゃなければいい？ tocprinterを使っているのがreview-indexだけ。整理が必要。post1.0
@@ -65,3 +64,4 @@ h3. DONE
  * //sourceと//list、//emlistの使い分け->//sourceは採番しない//list、という位置づけ、と思ったら//emlistでもキャプションは付けられる。でもタグ名としては別の物を用意する（何かのフック？　実装は今のところは同じ見た目になってもよい）
  * [-topbuilder.rbを追従-]→done
  * [-QUICKSTART.rdocまたはUSAGE.rdocに相当するものが必要。基本的にformat.rdocなどを見てもらうという前提で、セットアップ、ディレクトリ構成、review-compile、review2〜、review-preproc、review-pdfmaker、review-epubmakerをごく簡単に説明する。-]→done
+ * コラムの末尾を示す方法がほしい →ネスティングの話？ 擬似みだしで後で消すとか。ネスティングpost 1.0
