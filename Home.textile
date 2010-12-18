@@ -38,6 +38,7 @@ h4. post 1.0
  * エラーの名前が微妙→KeyErrorは名前を変える（Ruby1.9の組み込みエラーとかぶっているため）
 * #@maplines の導入。
 * review-*makerにプリプロセッサの実行を追加。 
+* //source 使用時にハイライト（GNU Source-highlightかな？）
  
 h3. DONE
 
