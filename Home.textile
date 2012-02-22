@@ -10,6 +10,13 @@ h3. doc
 * [[format.rdoc|https://github.com/kmuto/review/blob/master/doc/format.rdoc]]
 * [[note for ReVIEW format spec]]
 
+h3. 支援ツール
+
+* [[Emacsモード(review-el)|https://github.com/kmuto/review-el]]
+* [[秀丸マクロ(review-hidemaru)|https://github.com/kmuto/review-hidemaru]]
+* [[CotEditorマクロ(review-coteditor)|https://github.com/kmuto/review-coteditor]]
+* [[miモード|http://seuzo.net/entry/2012/02/21/222036]]
+
 h3. TODO
 
  * gem版2.0リリース
