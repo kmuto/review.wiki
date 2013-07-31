@@ -16,12 +16,14 @@ h2. 言語
 
 h2. 参加方法
 
-pre. To: review@qwik.jp
-Cc: kmuto at debian.org
-何か本文に内容
+（※注意: 2013年8月1日よりメーリングリストサーバおよび登録・配信方法を変更しております）
 
-でメールを送ると登録できます(atは@に変更してください)。解除するには空メールをreview@qwik.jpに送ります。
-qwikの性質上、本メーリングリストでCc:を使ってほかの人（やほかのメーリングリスト）を入れるとその人を登録してしまうので、注意してください。
+http://kmuto.jp/mailman/listinfo/review のページよりご登録ください。
+
+「メールアドレス」にお使いのアドレスを記入して「入会を申し込む」をクリックすると、確認のメールが届きます。
+記述されたURLにアクセスするか、メールに返信を返すと、メーリングリストに加入したことになります。
+
+解除するには、上記のページから同様に解除手続きを行ってください。
 
 h2. ReVIEWの取得方法
 
@@ -31,10 +33,6 @@ ReVIEWのソースコードはgithub.comで管理しています。
 
 - git: git://github.com/kmuto/review.git
 - SVN: https://kmuto.jp/svn/review/trunk
-
-h2. qwikWeb
-
-詳しくは、 "qwikWeb":http://qwik.jp/ ホームページをご覧ください。
 
 h1. ReVIEW list (English)
 
@@ -54,16 +52,7 @@ Any of
 
 h2. How to subscribe?
 
-Send a mail like (replace at by @):
-
-pre. To: review@qwik.jp
-Cc: kmuto at debian.org
-...Something in context...
-
-If you'd like to unsubscribe, send an empty message to review@qwik.jp.
-
-Be careful to add someone in discussions by Cc:.
-Because of the implementation of qwik, it means you'll regist whom in this list.
+You can subscribe/unsubscribe from http://kmuto.jp/mailman/listinfo/review
 
 h2. How to get ReVIEW?
 
@@ -73,7 +62,3 @@ Please see "http://github.com/kmuto/review":http://github.com/kmuto/review for d
 
 - git: git://github.com/kmuto/review.git
 - SVN: https://kmuto.jp/svn/review/trunk
-
-h2. About qwikWeb
-
-Please see "qwikWeb":http://qwik.jp/ for details.
