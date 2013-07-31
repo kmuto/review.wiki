@@ -18,7 +18,7 @@ h2. 参加方法
 
 （※注意: 2013年8月1日よりメーリングリストサーバおよび登録・配信方法を変更しております）
 
-http://kmuto.jp/mailman/listinfo/review のページよりご登録ください。
+"http://kmuto.jp/mailman/listinfo/review":http://kmuto.jp/mailman/listinfo/review のページよりご登録ください。
 
 「メールアドレス」にお使いのアドレスを記入して「入会を申し込む」をクリックすると、確認のメールが届きます。
 記述されたURLにアクセスするか、メールに返信を返すと、メーリングリストに加入したことになります。
@@ -52,7 +52,7 @@ Any of
 
 h2. How to subscribe?
 
-You can subscribe/unsubscribe from http://kmuto.jp/mailman/listinfo/review
+You can subscribe/unsubscribe from "http://kmuto.jp/mailman/listinfo/review":http://kmuto.jp/mailman/listinfo/review
 
 h2. How to get ReVIEW?
 
