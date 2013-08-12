@@ -16,13 +16,12 @@ h3. 支援ツール
 * [[秀丸マクロ(review-hidemaru)|https://github.com/kmuto/review-hidemaru]]
 * [[CotEditorマクロ(review-coteditor)|https://github.com/kmuto/review-coteditor]]
 * [[miモード|http://seuzo.net/entry/2012/02/21/222036]]
+* [[VirtualBox環境イメージ|http://d.kmuto.jp/20130811.html#p01]]
 
 h3. TODO
 
  * gem版2.0リリース
- * ガイドブック制作・販売 →kmuto作成すること
- * IDGXMLビルダの部対応 →partの対応自体がよくわからん。PARTに部名を書く
- * サンプルブックがほしい。何かいいドキュメントはないか？ ひととおり書式が入ってるもの
+ * ガイドブック制作・廉価販売
  
 h4. post 1.0
 
@@ -53,8 +52,9 @@ h4. post 1.0
 * //source 使用時にハイライト（GNU Source-highlightかな？）
  
 h3. DONE
-
-* [-PARAMS削除しよう。-]→削除した。手元にある限りでは使ってない。
+ * [-IDGXMLビルダの部対応 →partの対応自体がよくわからん。PARTに部名を書く-]→運用ツール側っぽいけどとりあえず対処した
+ * [-サンプルブックがほしい。何かいいドキュメントはないか？ ひととおり書式が入ってるもの-]→入ってる
+ * [-PARAMS削除しよう。-]→削除した。手元にある限りでは使ってない。
  * [-hdnumberingmodeって実はもういらない？ →オプションの表示からは消す。nariさんに聞く?-] deprecated扱いにした。そもそもparamsオブジェクト化したときに動いてなかったようだが…
  * [-numberlessimageの結果がおかしくなった。これはキャプションのみで番号ナシにしたいのかな。→indepimageに統合-] →indepimageに統合した。aliasで使用可能
  * [-Windowsでの検証。Cygwin-] DONE。ちゃんと動いた
