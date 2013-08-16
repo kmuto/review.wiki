@@ -97,7 +97,7 @@
 * ``//comment``の引数を0..1に変更
 * ``//source``の引数を0..1に変更
 
-== htmlbuilder
+## htmlbuilder
 
 * HTML5では``<tt>``を``<code>``に変更
 * ``@<bou>``を追加
