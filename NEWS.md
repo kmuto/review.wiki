@@ -62,9 +62,11 @@
 
 ## 全般
 
+* markdownbuilder追加
 * inaobuilder追加
 * jewelerからbundlerに変更
 * review-initコマンドを追加
+* プリプロセスでMIMEと半角カナを保持
 * エスケープされるべきところでされないバグを修正(``[...]``内で「``]``」がエスケープできない等)
 * その他多数のバグ修正
 
