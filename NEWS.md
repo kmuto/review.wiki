@@ -46,13 +46,14 @@
 * strip ReVIEW tag in ``<title>``
 
 ## latexbuilder
-* add macro ``\reviewbibref`` and ``\reviewimageref``
 * add some macro for ReVIEW(``\reviewindepimagecaption``, ``\reviewth``, ``\reviewem`` and ``\reviewstrong``).
+* add argument of macro ``\reviewbibref``, ``\\reviewtableref`` and ``\reviewimageref`` to make link
 * add ``\usepackage{amsmath}`` in default template.
 * support ``//box``
 * support ``@<ami>``
 * add headline level 5 and 6 (paragraph, subparagraph)
 * escape all dash
+* add ``begin{alltt}..\end{alltt}`` into ``\reviewemlist``, ``\reviewlist`` and ``\reviewcmd``
 
 ***
 (in Japanese)
