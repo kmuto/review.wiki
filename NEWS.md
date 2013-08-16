@@ -2,11 +2,13 @@
 
 ## in general
 
+* add markdownbuilder
 * add inaobuilder
 * use bundler instead of jeweler
 * add review-init command
-* fix many escape bug (enable escape ``\[`` in ``[...]``, etc.)
-* many bugs are fixed
+* preserve MIME and JIS X 0201 kana during a preprocess
+* fix many escape bugs (enable escape ``\[`` in ``[...]``, etc.)
+* many other bugfixs
 
 ## review-compile
 
@@ -28,19 +30,29 @@
 ## review-pdfmaker
 
 * separate tex template file from source code (see review.tex.erb)
+* support layouts like HTMLbuilder
 
 ## review-compile
 
 * add command ``//centering``
 * add command ``//olnum``
-* fix arguments of ``//comment`` (1 -> 0..1)
-* fix arguments of ``//source`` (1 -> 0..1)
+* change # of arguments of ``//comment`` (1 -> 0..1)
+* change # of arguments of ``//source`` (1 -> 0..1)
 
 ## htmlbuilder
 * use ``<code>`` instead of ``<tt>`` in HTML5
 * support ``@<bou>`` (you should use CSS3)
 * support highlight with pygments
+* strip ReVIEW tag in ``<title>``
 
+## latexbuilder
+* add macro ``\reviewbibref`` and ``\reviewimageref``
+* add some macro for ReVIEW(``\reviewindepimagecaption``, ``\reviewth``, ``\reviewem`` and ``\reviewstrong``).
+* add ``\usepackage{amsmath}`` in default template.
+* support ``//box``
+* support ``@<ami>``
+* add headline level 5 and 6 (paragraph, subparagraph)
+* escape all dash
 
 ***
 (in Japanese)
