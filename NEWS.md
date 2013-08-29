@@ -66,7 +66,7 @@
 * inaobuilder追加
 * jewelerからbundlerに変更
 * review-initコマンドを追加
-* プリプロセスでMIMEと半角カナを保持
+* プリプロセスでMIMEと半角カナを保持するよう修正
 * エスケープされるべきところでされないバグを修正(``[...]``内で「``]``」がエスケープできない等)
 * その他多数のバグ修正
 
@@ -76,11 +76,10 @@
 * --toclevelオプション追加
 * --tabwidthオプション追加
 * --output-fileオプション追加
-* --footnotetextオプション追加
 
 ## review-epubmakerとreview-pdfmaker共通
 
-* PARTファイルの中にfoo.reといったファイル名を書けるよう修正
+* PARTファイルの中に``foo.re``といったファイル名を書けるよう修正
 * 一時ファイルのファイル名を変更(文書名+"-pdf" or 文書名+"-epub")
 
 ## review-epubmaker
@@ -89,6 +88,7 @@
 
 ## review-pdfmaker
 * review.tex.erbファイル追加
+* HTMLbuilderのようにlayoutsファイルをサポート
 
 ## review-compile
 
@@ -99,6 +99,17 @@
 
 ## htmlbuilder
 
-* HTML5では``<tt>``を``<code>``に変更
+* HTML5には``<tt>``がないので``<code>``に変更
 * ``@<bou>``を追加
 * pygmentsによるhighlightをサポート
+* ``<title>``内ではReVIEWのタグを無視するよう修正
+
+## latexbuilder
+* ReVIEW専用マクロを追加(``\reviewindepimagecaption``, ``\reviewth``, ``\reviewem`` and ``\reviewstrong``)
+* ``\reviewbibref``、``\\reviewtableref``、``\reviewimageref``マクロに引数を追加してリンクになるよう修正
+* デフォルトのテンプレートに``\usepackage{amsmath}``を追加
+* ``//box``記法をサポート
+* ``@<ami>``記法をサポート
+* 見出しレベル5と6を追加(paragraph, subparagraph)
+* ダッシュのエスケープを追加
+* ``begin{alltt}..\end{alltt}``は``\reviewemlist``、``\reviewlist``、``\reviewcmd``の各専用マクロ内で指定するよう(自分で再定義できるよう)修正
