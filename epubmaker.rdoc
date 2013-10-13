@@ -1,0 +1,19 @@
+= ReVIEW-ePubMakerの仕組み
+(ここに記述している内容は、現時点ではスタンドアロン実装の review-epubmaker のことではなく review-epubmaker-ng の実装についてです)
+
+== コマンドライン
+  review-epubmaker-ng YAMLファイル [生成ePUBファイル名]
+
+生成ePUBファイル名を省略すると、YAMLファイルのbookname設定が使われます。
+拡張子.epubが付くので、指定時には「.epub」は含めないでください。
+
+たとえば日にちベースの名前にしたければ「review-epubmaker-ng config.yaml hoge-$(LC_TIME=C date '+%Y%m%d')」
+
+== 処理の流れ (reviewepubmaker.rb#produce)
+1. YAMLファイルを読み込みます。ReVIEWのデフォルト→YAMLの値で上書き→epubmakerの値で未設定箇所を充当 という適用順序になっています。
+2. カレントにランダムなテンポラリフォルダを作成します。
+3. （YAMLで定義しているなら）hook_beforeprocessのフックスクリプトを実行します。この後にスタイルシートを取り込むので、SaSSなどを事前実行したいときにはここで呼び出すとよいでしょう。以降もそうですがフックスクリプトは実行属性が付いている必要があり、またカレントにある場合は「./スクリプト名」のように記述しないと呼び出しに失敗します。
+4. YAMLのstylesheetに配列で指定されたスタイルシート群をテンポラリフォルダにコピーします。
+5. 前付のうち、カバー（cover）、大扉（titlepage・titlepagefile）、原書大扉（originaltitlefile）、クレジット（credit）で実在するファイルが指定されていればそのままコピーします。ただし大扉だけは、titlepage=true、titlepagefile=nilの場合はテンプレートから生成します（#build_titlepage）。
+
+(まだ途中)
