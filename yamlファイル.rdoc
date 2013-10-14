@@ -11,6 +11,8 @@ review-epubmaker-ngのepubmaker化に向けてYAMLを整理。
 * bookname (str): ePUBファイルの名前
 * booktitle (str): 書名
 * language (str): XHTMLおよびテンプレートリソースで使用する言語。日本語「ja」、英語「en」。
+* urnid (str): 固有IDとして使用するドメイン。指定しない場合には、時刻に基づくランダムUUIDが入る
+* isbn (str): ISBN。nilの場合はePUBのBookIdはISBNではなくurnidが使われる。
 
 == バージョン
 * epubversion (int): ePUBバージョン（2 or 3）
@@ -88,7 +90,6 @@ FIXME:説明
 == 分類TODO
 * rights (sarray): 権利表記
 * description (str): ブックの説明
-* urnid (str): 固有IDに使用するドメイン。指定しない場合には、時刻に基づくランダムUUIDが入る
 * stylesheet (sarray): スタイルシート
 * toc (bool): 目次を出力するか
 * mytoc (bool): ePUBデフォルト以外の独自目次を作成するか
