@@ -31,16 +31,24 @@ epubversionを3にしたときには、htmlversionは必ず5になる。
 == 前付・後付
 * coverfile (str): カバーページのbody要素内に挿入する内容を記述したファイル名 ←FIXME:ヘッダフッタを入れるよりは単純コピーのほうがいいか？profileなどは単純コピー
 * coverimage (str): カバー用画像。画像ディレクトリ内に置いてもディレクトリ名は不要(例: cover.jpg)
+* cover_linear (bool): カバーページをePUBリーダーで開く内容に含めるか。デフォルトはnilで、カバーページはePUBリーダーの「書影」にのみ使われ、ePUBを開いた最初のページは大扉（titlepage）からとなる。trueにすると、カバーページが最初のページになる。
 * titlepage (bool): 大扉を出力するか
 * titlepagefile (str): 大扉ページのファイル名。titlepageがtrue、titlepagefileがnilの場合はテンプレートから作成。
 * originaltitlefile (str): 原書大扉ページのファイル名。nilの場合は入らない
 * profile (str): 著者紹介ページのファイル名。nilの場合は著者紹介は入らない
 * colophon (bool & str): 奥付を出力するか。trueの場合はテンプレートから生成。ファイル名の場合はそれを使用 ←FIXME:キモい
 
+== 目次
+* toc (bool): 目次を出力するか ←FIXME:どういう意味だっけ
+* mytoc (bool): ePUBデフォルト以外の独自目次を作成するか
+
 == メタ情報・カバー・奥付
 互換性のために、以下はstrで指定しても内部で配列化される。
 
-* aut (sarray): 著者名
+* aut (sarray): 著者名。<dc:creator opf:role="aut">として登録される。
+
+以下は<dc:contributor opf:role="<職種>">として登録される。
+
 * prt (sarray): 出版社
 * asn (sarray): Associated name←FIXME:何？
 * ant (sarray): Bibliographic antecedent←FIXME:何？
@@ -50,8 +58,37 @@ epubversionを3にしたときには、htmlversionは必ず5になる。
 * ill (sarray): イラストレータ
 * pht (sarray): 撮影者
 * trl (sarray): 翻訳者
+* adp (sarray):
+* ann (sarray):
+* arr (sarray):
+* art (sarray):
+* aqt (sarray):
+* aft (sarray):
+* aui (sarray):
+* bkp (sarray):
+* cmm (sarray):
+* lyr (sarray):
+* mdc (sarray):
+* mus (sarray):
+* nrt (sarray):
+* oth (sarray):
+* pht (sarray):
+* red (sarray):
+* rev (sarray):
+* spn (sarray):
+* ths (sarray):
+* trc (sarray):
 
-TODO:a-*およびc-*の説明
+* a-adp, a-ann, a-arr, a-art, a-asn, a-aqt, a-aft, a-aui, a-ant, a-bkp, a-clb, a-cmm, a-dsr, a-edt, a-ill, a-lyr, a-mdc, a-mus, a-nrt, a-oth, a-pht, a-prt, a-red, a-rev, a-spn, a-ths, a-trc, a-trl (いずれもsarray): 上記に同じ情報だが、これらはautと同じように<dc:creator opf:role="<職種>">の値として登録される。←FIXME:contributorなauthorって必要だろうか?
+
+* rights (sarray): 権利表記
+* description (sarray): ブックの説明
+* type (sarray): 
+* format (sarray):
+* source (sarray):
+* relation (sarray):
+* coverage (sarray):
+* subject (sarray):
 
 == 刊行日
 * date (str): 最新版の刊行日。YYYY-MM-DD形式。
@@ -65,6 +102,7 @@ dateはePUBファイルの「日付情報」として使われる。historyは�
 * params (str): review-compileに渡すパラメータ。現状では--stylesheet=CSS名 でスタイルシートを渡す必要がある？ ←FIXME:そもそもイケてない
 * rename_for_legacy (bool): review-compile変換後ファイル名をリネームするか。デフォルトはnil（リネームしない）。trueにすると、PREDEFはpre01, pre02,...、CHAPSはchap01, chap02, ...、POSTDEFはpost01, post02, ...というファイル名で作成される。
 * imagedir (str): 図版のコピー元フォルダ。デフォルトはimages。※このほかにカレントのadv、coversフォルダからもコピーされる。
+* stylesheet (sarray): スタイルシート。配列で複数指定できる。
 
 == フック
 フックパラメータには実行するプログラム/スクリプトを指定する。カレントのプログラムを実行するには「./プログラム名」と記述する。
@@ -86,14 +124,6 @@ hook_prepackのプログラムには第1引数として第2段階（ePUB直前�
 FIXME:説明
 * texstyle (str): LaTeXスタイルファイル
 * texdocumentclass (sarray): LaTeXドキュメントクラス
-
-== 分類TODO
-* rights (sarray): 権利表記
-* description (str): ブックの説明
-* stylesheet (sarray): スタイルシート
-* toc (bool): 目次を出力するか
-* mytoc (bool): ePUBデフォルト以外の独自目次を作成するか
-* cover_linear (bool): カバーイメージをspineリニアに含めるか
 
 == デバッグ
 * debug (bool): デバッグフラグ。trueを指定すると、進行ログを標準出力に出力するほか、ePUB生成用のテンポラリフォルダとしてbooknameと同名のフォルダをカレントに作成して利用する。
