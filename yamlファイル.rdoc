@@ -1,35 +1,65 @@
 = yamlファイルの検討
 review-epubmaker-ngのepubmaker化に向けてYAMLを整理。
 
-== 型
+== 型説明
 * bool: 論理値trueかnil
 * int: 整数
 * str: 単一文字列
 * sarray: 文字列配列
 
-
 == パラメータ
-* bookname (str): ePUBファイルの名前になる
+* bookname (str): ePUBファイルの名前
 * booktitle (str): 書名
+* language (str): XHTMLおよびテンプレートリソースで使用する言語。日本語「ja」、英語「en」。
+
+== メタ情報・カバー・奥付
+
+互換性のために、以下はstrで指定しても内部で配列化される。
+
 * aut (sarray): 著者名
 * prt (sarray): 出版社
-* asn (sarray): Associated name
-* ant (sarray): Bibliographic antecedent
+* asn (sarray): Associated name←FIXME:何？
+* ant (sarray): Bibliographic antecedent←FIXME:何？
 * clb (sarray): 貢献者
 * edt (sarray): 編集者
 * dsr (sarray): デザイナ
 * ill (sarray): イラストレータ
 * pht (sarray): 撮影者
 * trl (sarray): 翻訳者
-* date (str): 刊行日
+
+TODO:a-*およびc-*の説明
+
+== 刊行日
+* date (str): 最新版の刊行日。YYYY-MM-DD形式。
+* history (sarray): 版履歴。YYYY-MM-DD形式で、版ごとに子配列として刷ごとの日付を格納する。
+  [ ["初版1刷刊行日", "初版2刷刊行日", ...], ["2版1刷刊行日", "2版2刷刊行日", ...] ,... ]
+
+dateはePUBファイルの「日付情報」として使われる。historyは奥付をテンプレートから生成するときに使われる。
+
+== フック
+フックパラメータには実行するプログラム/スクリプトを指定する。カレントのプログラムを実行するには「./プログラム名」と記述する。
+
+* hook_beforeprocess (str): epubmaker実行の最初に呼び出される。想定用途: スタイルシートの動的作成など。
+* hook_afterfrontmatter (str): カバー・大扉・原書扉・クレジットの作成後に呼び出される。想定用途: 左記の調整やPREDEF内容の前に入れたいものの追加など。
+* hook_afterbody (str): PREDEF/CHAPS/POSTDEFの変換後に呼び出される。想定用途: 変換後HTMLの加工、目次の調整など。
+* hook_afterbackmatter (str): 著者紹介・奥付の作成後に呼び出される。想定用途: 左記の調整や最後に入れたいものの追加など。
+* hook_aftercopyimage (str): 画像をコピーした後に呼び出される。想定用途: 左記の調整など。
+* hook_prepack (str): ePUBのzip化直前に呼び出される。想定用途: opfファイルやncxファイルの調整など。
+
+hook_prepackのプログラムには第1引数として第2段階（ePUB直前）のテンポラリフォルダが渡される。それ以外のプログラムには第1引数として第1段階のテンポラリフォルダ（フラットなフォルダ）が渡される。
+
+== LaTeXビルダ向け
+FIXME:説明
+* texstyle (str): LaTeXスタイルファイル
+* texdocumentclass (sarray): LaTeXドキュメントクラス
+
+== 分類TODO
 * rights (sarray): 権利表記
 * description (str): ブックの説明
 * coverfile (str): カバーページのbody要素内に挿入する内容を記述したファイル名
 * coverimage (str): カバー用画像。画像ディレクトリ内に置いてもディレクトリ名は不要(例: cover.jpg)
 * urnid (str): 固有IDに使用するドメイン。指定しない場合には、時刻に基づくランダムUUIDが入る
 * stylesheet (sarray): スタイルシート
-* texstyle (str): LaTeXスタイルファイル
-* texdocumentclass (sarray): LaTeXドキュメントクラス
 * toclevel (int): 目次抽出レベル
 * secnolevel (int): 本文（CHAPS）の見出し採番レベル
 * epubversion (int): ePUBバージョン（2 or 3）
@@ -40,7 +70,7 @@ review-epubmaker-ngのepubmaker化に向けてYAMLを整理。
 * colophon (bool & str): 奥付を出力するか。trueの場合はテンプレートから生成。ファイル名の場合はそれを使用
 * cover_linear (bool): カバーイメージをspineリニアに含めるか
 * params (str): review-compileに渡すパラメータ--stylesheet=sample.css
-* debug (bool): デバッグフラグ
+* debug (bool): デバッグフラグ。trueを指定すると、進行ログを標準出力に出力するほか、ePUB生成用のテンポラリフォルダとしてbooknameと同名のフォルダをカレントに作成して利用する。
 
 == 廃止パラメータ
-* posthook (str): XHTML変換後に実行されるスクリプト。hook_*に移行。
+* posthook (str): XHTML変換後に実行されるスクリプト。目的のhook_*に移行していただきたい。
