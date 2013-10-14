@@ -7,10 +7,28 @@ review-epubmaker-ngのepubmaker化に向けてYAMLを整理。
 * str: 単一文字列
 * sarray: 文字列配列
 
-== パラメータ
+== 書名・言語
 * bookname (str): ePUBファイルの名前
 * booktitle (str): 書名
 * language (str): XHTMLおよびテンプレートリソースで使用する言語。日本語「ja」、英語「en」。
+
+== バージョン
+* epubversion (int): ePUBバージョン（2 or 3）
+* htmlversion (int): HTMLバージョン (4 or 5)
+
+epubversionを3にしたときには、htmlversionは必ず5になる。
+
+== 目次・採番
+* toclevel (int): 目次抽出レベル。最低1
+* secnolevel (int): 本文（CHAPS）の見出し採番レベル。最低0、デフォルト2
+* pre_secnolevel (int): 前付（PREDEF）の見出し採番レベル。最低0、デフォルト0
+* post_secnolevel (int): 後付（POSTDEF）の見出し採番レベル。最低0、デフォルト0
+* part_secnolevel (int): 部扉（PART）の見出し採番レベル。最低0、デフォルト1
+
+== 前付・後付
+* coverfile (str): カバーページのbody要素内に挿入する内容を記述したファイル名
+* coverimage (str): カバー用画像。画像ディレクトリ内に置いてもディレクトリ名は不要(例: cover.jpg)
+* colophon (bool & str): 奥付を出力するか。trueの場合はテンプレートから生成。ファイル名の場合はそれを使用 ←FIXME:キモい
 
 == メタ情報・カバー・奥付
 
@@ -57,20 +75,15 @@ FIXME:説明
 == 分類TODO
 * rights (sarray): 権利表記
 * description (str): ブックの説明
-* coverfile (str): カバーページのbody要素内に挿入する内容を記述したファイル名
-* coverimage (str): カバー用画像。画像ディレクトリ内に置いてもディレクトリ名は不要(例: cover.jpg)
 * urnid (str): 固有IDに使用するドメイン。指定しない場合には、時刻に基づくランダムUUIDが入る
 * stylesheet (sarray): スタイルシート
-* toclevel (int): 目次抽出レベル
-* secnolevel (int): 本文（CHAPS）の見出し採番レベル
-* epubversion (int): ePUBバージョン（2 or 3）
-* htmlversion (int): HTMLバージョン (4 or 5)
+* params (str): review-compileに渡すパラメータ--stylesheet=sample.css ←FIXME:そもそもイケてない
 * titlepage (bool): 表紙を出力するか
 * toc (bool): 目次を出力するか
 * mytoc (bool): ePUBデフォルト以外の独自目次を作成するか
-* colophon (bool & str): 奥付を出力するか。trueの場合はテンプレートから生成。ファイル名の場合はそれを使用
 * cover_linear (bool): カバーイメージをspineリニアに含めるか
-* params (str): review-compileに渡すパラメータ--stylesheet=sample.css
+
+== デバッグ
 * debug (bool): デバッグフラグ。trueを指定すると、進行ログを標準出力に出力するほか、ePUB生成用のテンポラリフォルダとしてbooknameと同名のフォルダをカレントに作成して利用する。
 
 == 廃止パラメータ
