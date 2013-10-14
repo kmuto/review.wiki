@@ -15,6 +15,7 @@ review-epubmaker-ngのepubmaker化に向けてYAMLを整理。
 == バージョン
 * epubversion (int): ePUBバージョン（2 or 3）
 * htmlversion (int): HTMLバージョン (4 or 5)
+* htmlext (str): 生成するHTMLファイルの拡張子。デフォルトは「html」
 
 epubversionを3にしたときには、htmlversionは必ず5になる。
 
@@ -26,12 +27,15 @@ epubversionを3にしたときには、htmlversionは必ず5になる。
 * part_secnolevel (int): 部扉（PART）の見出し採番レベル。最低0、デフォルト1
 
 == 前付・後付
-* coverfile (str): カバーページのbody要素内に挿入する内容を記述したファイル名
+* coverfile (str): カバーページのbody要素内に挿入する内容を記述したファイル名 ←FIXME:ヘッダフッタを入れるよりは単純コピーのほうがいいか？profileなどは単純コピー
 * coverimage (str): カバー用画像。画像ディレクトリ内に置いてもディレクトリ名は不要(例: cover.jpg)
+* titlepage (bool): 大扉を出力するか
+* titlepagefile (str): 大扉ページのファイル名。titlepageがtrue、titlepagefileがnilの場合はテンプレートから作成。
+* originaltitlefile (str): 原書大扉ページのファイル名。nilの場合は入らない
+* profile (str): 著者紹介ページのファイル名。nilの場合は著者紹介は入らない
 * colophon (bool & str): 奥付を出力するか。trueの場合はテンプレートから生成。ファイル名の場合はそれを使用 ←FIXME:キモい
 
 == メタ情報・カバー・奥付
-
 互換性のために、以下はstrで指定しても内部で配列化される。
 
 * aut (sarray): 著者名
@@ -55,6 +59,11 @@ TODO:a-*およびc-*の説明
 
 dateはePUBファイルの「日付情報」として使われる。historyは奥付をテンプレートから生成するときに使われる。
 
+== ReVIEW変換
+* params (str): review-compileに渡すパラメータ。現状では--stylesheet=CSS名 でスタイルシートを渡す必要がある？ ←FIXME:そもそもイケてない
+* rename_for_legacy (bool): review-compile変換後ファイル名をリネームするか。デフォルトはnil（リネームしない）。trueにすると、PREDEFはpre01, pre02,...、CHAPSはchap01, chap02, ...、POSTDEFはpost01, post02, ...というファイル名で作成される。
+* imagedir (str): 図版のコピー元フォルダ。デフォルトはimages。※このほかにカレントのadv、coversフォルダからもコピーされる。
+
 == フック
 フックパラメータには実行するプログラム/スクリプトを指定する。カレントのプログラムを実行するには「./プログラム名」と記述する。
 
@@ -67,6 +76,10 @@ dateはePUBファイルの「日付情報」として使われる。historyは�
 
 hook_prepackのプログラムには第1引数として第2段階（ePUB直前）のテンポラリフォルダが渡される。それ以外のプログラムには第1引数として第1段階のテンポラリフォルダ（フラットなフォルダ）が渡される。
 
+== 外部コマンド
+* zip_stage1 (str): ePUBファイルのmimetypeをアーカイブするコマンドライン。第1引数にePUBファイル名、第2引数にmimetypeファイル名が渡される。mimetypeは非圧縮でなければならない。デフォルトは-0Xq
+* zip_stage2 (str): ePUBファイルの残りのコンテンツをアーカイブするコマンドライン。第1引数にePUBファイル名、第2引数以降にOEBPS META-INFが渡される。デフォルトは-Xr9Dq
+
 == LaTeXビルダ向け
 FIXME:説明
 * texstyle (str): LaTeXスタイルファイル
@@ -77,8 +90,6 @@ FIXME:説明
 * description (str): ブックの説明
 * urnid (str): 固有IDに使用するドメイン。指定しない場合には、時刻に基づくランダムUUIDが入る
 * stylesheet (sarray): スタイルシート
-* params (str): review-compileに渡すパラメータ--stylesheet=sample.css ←FIXME:そもそもイケてない
-* titlepage (bool): 表紙を出力するか
 * toc (bool): 目次を出力するか
 * mytoc (bool): ePUBデフォルト以外の独自目次を作成するか
 * cover_linear (bool): カバーイメージをspineリニアに含めるか
