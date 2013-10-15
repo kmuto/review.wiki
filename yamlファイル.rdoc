@@ -110,7 +110,7 @@ dateはePUBファイルの「日付情報」として使われる。historyは�
 == フック
 フックパラメータには実行するプログラム/スクリプトを指定する。カレントのプログラムを実行するには「./プログラム名」と記述する。
 
-* hook_beforeprocess (str): epubmaker実行の最初に呼び出される。想定用途: スタイルシートの動的作成など。
+* hook_beforeprocess (str): epubmaker実行の最初に呼び出される。想定用途: スタイルシートの動的作成、imagesのシンボリックリンクなど。
 * hook_afterfrontmatter (str): カバー・大扉・原書扉・クレジットの作成後に呼び出される。想定用途: 左記の調整やPREDEF内容の前に入れたいものの追加など。
 * hook_afterbody (str): PREDEF/CHAPS/POSTDEFの変換後に呼び出される。想定用途: 変換後HTMLの加工、目次の調整など。
 * hook_afterbackmatter (str): 著者紹介・奥付の作成後に呼び出される。想定用途: 左記の調整や最後に入れたいものの追加など。
