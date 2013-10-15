@@ -10,6 +10,9 @@ review-epubmaker-ngのepubmaker化に向けてYAMLを整理。
 == 書名・言語
 * bookname (str): ePUBファイルの名前
 * booktitle (str): 書名
+* title (str): 書名 ←FIXME:booktitleとの差異
+* subtitle (str): サブタイトル
+* title-en: 英語原書タイトル ←FIXME:現状オライリー用カスタムで使用してるだけ
 * language (str): XHTMLおよびテンプレートリソースで使用する言語。日本語「ja」、英語「en」。
 * urnid (str): 固有IDとして使用するドメイン。指定しない場合には、時刻に基づくランダムUUIDが入る
 * isbn (str): ISBN。nilの場合はePUBのBookIdはISBNではなくurnidが使われる。
