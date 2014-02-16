@@ -1,10 +1,10 @@
 Welcome to the review wiki!
 
-h3. list (メーリングリスト)
+h3. Mailing List (メーリングリスト)
 
 * [[ReVIEW list]]
 
-h3. doc
+h3. Documents
 
 * [[quickstart.rdoc|https://github.com/kmuto/review/blob/master/doc/quickstart.rdoc]]
 * [[format.rdoc|https://github.com/kmuto/review/blob/master/doc/format.rdoc]]
@@ -12,7 +12,7 @@ h3. doc
 * [[ReVIEW-ePUBMakerの仕組み|epubmaker]]
 * [[yamlファイル]]
 
-h3. 支援ツール
+h3. Tools
 
 * [[Emacsモード(review-el)|https://github.com/kmuto/review-el]]
 * [[秀丸マクロ(review-hidemaru)|https://github.com/kmuto/review-hidemaru]]
