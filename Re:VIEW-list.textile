@@ -1,10 +1,10 @@
-h1. ReVIEWメーリングリスト
+h1. Re:VIEWメーリングリスト
 
-拡張可能な簡易タグフォーマットからHTMLやXML、LaTeXなどに変換できるソフトウェア「ReVIEW」のメーリングリストです。
+拡張可能な簡易タグフォーマットからHTMLやXML、LaTeXなどに変換できるソフトウェア「Re:VIEW」のメーリングリストです。
 
 h2. 参加資格
 
-開発者、執筆者、編集者、DTPオペレータ、その他ReVIEWに興味を持っている方ならどなたでもご参加いただけます。
+開発者、執筆者、編集者、DTPオペレータ、その他Re:VIEWに興味を持っている方ならどなたでもご参加いただけます。
 
 h2. 言語
 
@@ -25,22 +25,22 @@ h2. 参加方法
 
 解除するには、上記のページから同様に解除手続きを行ってください。
 
-h2. ReVIEWの取得方法
+h2. Re:VIEWの取得方法
 
-ReVIEWのソースコードはgithub.comで管理しています。
+Re:VIEWのソースコードはgithub.comで管理しています。
 
 "http://github.com/kmuto/review":http://github.com/kmuto/review をご覧ください。
 
 - git: git://github.com/kmuto/review.git
 - SVN: https://kmuto.jp/svn/review/trunk
 
-h1. ReVIEW list (English)
+h1. Re:VIEW list (English)
 
-Here is a introduction of the list of ''ReVIEW''. ReVIEW is converter to HTML, XML, LaTeX from extensible simplified tagged document.
+Here is a introduction of the list of ''Re:VIEW''. Re:VIEW is converter to HTML, XML, LaTeX from extensible simplified tagged document.
 
 h2. Who can join?
 
-Anyone who has a interest for ReVIEW, like developers, authors, editors, DTP operators, and so on.
+Anyone who has a interest for Re:VIEW, like developers, authors, editors, DTP operators, and so on.
 
 h2. Language
 
@@ -54,9 +54,9 @@ h2. How to subscribe?
 
 You can subscribe/unsubscribe from "http://kmuto.jp/mailman/listinfo/review":http://kmuto.jp/mailman/listinfo/review
 
-h2. How to get ReVIEW?
+h2. How to get Re:VIEW?
 
-ReVIEW source code is managed at github.com. 
+Re:VIEW source code is managed at github.com. 
 
 Please see "http://github.com/kmuto/review":http://github.com/kmuto/review for details.
 
