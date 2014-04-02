@@ -1,3 +1,5 @@
+-> [[NEWS_ja]]
+
 # version 1.2.0
 
 ## In general
