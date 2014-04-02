@@ -1,3 +1,44 @@
+# version 1.2.0
+
+## In general
+
+* 'ReVIEW' has been renamed to 'Re:VIEW'
+* Improve the image file finder.
+
+## Commands
+
+### review-epubmaker-ng / review-epubmaker
+
+* Support font embedding
+* Support MathML in EPUB3
+* Add prefix 'rv-' to ID
+* Add pht(Photographer / 撮影者) and csl(Consultant / 監修者)
+* Strip HTML element in chapter items of TOC (review-epubmaker)
+
+### review-pdfmaker
+
+* Add "texcommand" in config.yml to support LuaLaTeX or other latex command
+
+### review-init
+
+* Fix error installed by gem
+
+## Builders
+
+### HTMLBuilder
+
+* Use pygments higlighting only if "pygments: true" is defined.
+* Support epub:type="noteref" and epub:type="footnote" in EPUB3
+
+### LATEXBuilder
+
+* Add newline after //bibpaper
+
+### MARKDOWNBuilder
+
+* Support ``@<em>{}`` (same as ``@<i>``) and ``@<strong>{}`` (same as ``@<b>``)
+
+
 # version 1.1
 
 ## in general
