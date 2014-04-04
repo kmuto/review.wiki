@@ -12,6 +12,7 @@ h3. Documents
 * [[ReVIEW-ePUBMakerの仕組み|epubmaker]]
 * [[config.yml]]
 * [[catalog.yml]]
+* [[画像ファイルの扱い|ImagePath]]
 
 h3. Tools
 
