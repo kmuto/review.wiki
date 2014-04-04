@@ -4,17 +4,17 @@ Re:VIEWで使用する画像は、任意の画像ディレクトリ（デフォ�
 
 画像が多すぎる場合は、章ごとにファイル名やディレクトリで分類することもできます。
 
-* ``<imgdir>/<chapid>/<id>.<ext>`` # 章のディレクトリを作成
-* ``<imgdir>/<chapid>-<id>.<ext>`` # ファイル名に章の名前を追加する
+* ``<imgdir>/<chapid>/<id>.<ext>`` # images/ch01/foo.png
+* ``<imgdir>/<chapid>-<id>.<ext>`` # images/ch01-foo.png
 
 特定のビルダーで画像フォーマットを変更したい場合（PDFはeps、HTMLはjpgなど）は、ビルダーのディレクトリを作成してください。
 
-* ``<imgdir>/<builder>/<id>.<ext>``
+* ``<imgdir>/<builder>/<id>.<ext>`` # images/html/foo.png
 
 ビルダーと章の分類を組み合わせることも可能です。
 
-* ``<imgdir>/<builder>/<chapid>/<id>.<ext>``
-* ``<imgdir>/<builder>/<chapid>-<id>.<ext>``
+* ``<imgdir>/<builder>/<chapid>/<id>.<ext>`` # images/html/ch01/foo.png
+* ``<imgdir>/<builder>/<chapid>-<id>.<ext>`` # images/html/ch01-foo.png
 
 以上をまとめると、画像の探索順序は以下のようになります。
 
