@@ -10,7 +10,8 @@ h3. Documents
 * [[format.rdoc|https://github.com/kmuto/review/blob/master/doc/format.rdoc]]
 * [[note for ReVIEW format spec]]
 * [[ReVIEW-ePUBMakerの仕組み|epubmaker]]
-* [[yamlファイル]]
+* [[config.yml]]
+* [[catalog.yml]]
 
 h3. Tools
 
