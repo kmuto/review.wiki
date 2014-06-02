@@ -25,3 +25,13 @@ CHAPS:
     - ch02.re
     - ch03.re
 ```
+
+部を re ファイルにすることもできます。
+
+```
+CHAPS:
+  - ch01.re
+  - part1.re:
+    - ch02.re
+    - ch03.re
+```
