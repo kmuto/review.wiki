@@ -1,4 +1,9 @@
 (in English: [[NEWS]])
+
+# Version 1.3.0の変更点
+
+TBD
+
 # Version 1.2.0の主な変更点
 
 ## 全般
