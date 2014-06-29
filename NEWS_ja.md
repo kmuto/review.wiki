@@ -10,7 +10,7 @@
 * *.reのファイルは必ずカタログファイルと同じ階層に置くことにしました。
 * config.rbを使った設定を廃止しました。
 * 文書ディレクトリ内にあるlib/review/以下のファイルの読み込み機能を廃止しました。
-* 付録の見出し表記を指定する設定`appendix_format`（arabic, roman, alphaを指定）を追加しました。
+* 付録の見出し表記を指定する設定`appendix_format`（arabic, roman, alphaのいずれかを指定）を追加しました。
 
 ## コマンド
 * 同じバージョンのreview-compileを使用するようにしました。
