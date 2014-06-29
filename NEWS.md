@@ -12,6 +12,23 @@
 * Discontinue feature of loading lib/review/* files in the document directory.
 * Introduce config `appendix_format` (arabic, roman, or alpha) to set an appendix heading style.
 
+## Commands
+* Force to use review-compile with the same version.
+* Add `--version` to display the version.
+
+### review-compile
+* Add --catalogfile` to set a catalog file.
+
+### review-pdfmaker
+* Remove tmpdir for build.
+* Exit when any errors occur.
+* Add `--ignore-errors` to proceed even when any errors occur.
+* Generate ebb/bb files of image files in the image directory.
+* Add `--[no-]debug` to override `debug` in the config.yml.
+
+### review-init
+* Generate consistent CSS filenames.
+
 # version 1.2.0
 
 ## In general
