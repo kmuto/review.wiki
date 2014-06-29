@@ -29,6 +29,27 @@
 ### review-init
 * Generate consistent CSS filenames.
 
+### review-epubmaker
+* Rename review-empumaker to review-empumaker-legacy, then rename review-empumaker-ng to review-empumaker.
+* Add `verify_target_images` and `force_include_images` configs which are related to including images in the EPUB file.
+
+## Builders
+### htmlbuilder
+* Add a reverse link from the footnote to the body.
+* Escape hyphens in the HTML comment tags.
+* Normalize 'id' attributes.
+* Enable to refer to the section titles from a layout file (`toc`).
+* Enable to refer to the prev/next section from a layout file (`prev_chapter`, `next_chapter`).
+
+### latexbuilder
+* Add columns in the TOC.
+* Change a image file extension as PDF in the graph notation.
+
+### Code contributors
+* kazutomi
+* dmiyakawa
+* zunda
+
 # version 1.2.0
 
 ## In general
