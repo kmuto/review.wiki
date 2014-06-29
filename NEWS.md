@@ -45,7 +45,7 @@
 * Add columns in the TOC.
 * Change a image file extension as PDF in the graph notation.
 
-### Code contributors
+## Code contributors
 * kazutomi
 * dmiyakawa
 * zunda
