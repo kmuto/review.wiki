@@ -1,15 +1,36 @@
 (in English: [[NEWS]])
 
-# Version 1.3.0の変更点
+# Version 1.3.0の主な変更点（2014-06-29）
 
 ## 全般
-TBD
+* カタログファイル（CHAPS/PREDEF/POSTDEF/PART）の代わりにcatalog.ymlを使用できるようにしました。
+* コラムを参照する `@<column>{}` を追加しました。
 
 ## コマンド
-TBD
+### review-pdfmaker
+* ビルド用の一時ディレクトリを削除するようにしました。
+* 途中でエラーが発生した場合に動作を停止するようにしました。
+* 途中でエラーが発生しても停止せずに実行し続ける `--ignore-errors` オプションを追加しました。
+
+### review-init
+* 出力されるCSSのファイル名を統一しました。
+
+### review-epubmaker
+* review-empumaker-ngから名称を変更しました。旧review-epubmakerはreview-epubmaker-legacyに名称を変更しました。
 
 ## Builders
-TBD
+* `@<chapref>{}` で部を参照できるようにしました。
+
+### htmlbuilder
+* 脚注から参照元の本文に戻れるようにしました。
+* HTMLコメント内でハイフンのエスケープをするようにしました。
+### latexbuilder
+* コラムを目次に含めるようにしました。
+
+## コントリビュータ
+* @kazutomi さん
+* @zunda さん
+* @dmiyakawa さん
 
 # Version 1.2.0の主な変更点
 
