@@ -3,7 +3,7 @@
 # Version 1.3.0の主な変更点
 
 ## 全般
-* カタログファイル（CHAPS/PREDEF/POSTDEF/PART）の代わりにcatalog.ymlを使用できるようにしました。
+* 従来のカタログファイルの代わりにcatalog.ymlを使用できるようにしました。
 * コラムを参照する`@<column>{}`を追加しました。
 * `@<chapref>{}`で部を参照できるようにしました。
 * セーフモード（環境変数`REVIEW_SAFE_MODE`の設定）を追加しました。
