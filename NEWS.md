@@ -1,5 +1,17 @@
 -> [[NEWS_ja]]
 
+# version 1.3.0
+
+## In general
+* Introduce a new catalog file `catalog.yml`.
+* Support `@<column>{}` to refer to the column.
+* Enable `@<chapref>{}` to refert to the part.
+* Add safe mode as an environment variable 'REVIEW_SAFE_MODE'.
+* Force *.re files to put on the same directory of the catalog files.
+* Discontinue feature of setting with config.rb.
+* Discontinue feature of loading lib/review/* files in the document directory.
+* Introduce config `appendix_format` (arabic, roman, or alpha) to set an appendix heading style.
+
 # version 1.2.0
 
 ## In general
