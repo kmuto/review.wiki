@@ -4,8 +4,8 @@
 
 ## 全般
 * カタログファイル（CHAPS/PREDEF/POSTDEF/PART）の代わりにcatalog.ymlを使用できるようにしました。
-* コラムを参照する `@<column>{}` を追加しました。
-* セーフモード（環境変数 `REVIEW_SAFE_MODE` の設定）を追加しました。
+* コラムを参照する`@<column>{}`を追加しました。
+* セーフモード（環境変数`REVIEW_SAFE_MODE`の設定）を追加しました。
 
 ## コマンド
 * 同じバージョンのreview-compileを使用するようにしました。
@@ -13,22 +13,25 @@
 ### review-pdfmaker
 * ビルド用の一時ディレクトリを削除するようにしました。
 * 途中でエラーが発生した場合に動作を停止するようにしました。
-* 途中でエラーが発生しても停止せずに実行し続ける `--ignore-errors` オプションを追加しました。
+* 途中でエラーが発生しても停止せずに実行し続ける`--ignore-errors`オプションを追加しました。
+* ディレクトリの深い場所にある画像ファイルのebb/bbファイルを作成するようにしました。
 
 ### review-init
 * 出力されるCSSのファイル名を統一しました。
 
 ### review-epubmaker
 * review-empumaker-ngから名称を変更しました。旧review-epubmakerはreview-epubmaker-legacyに名称を変更しました。
-* EPUBに同梱する画像の指定に関する `verify_target_images` と `force_include_images` オプションを追加しました。
+* EPUBに同梱する画像の指定に関する`verify_target_images`と`force_include_images`オプションを追加しました。
 
 ## Builders
-* `@<chapref>{}` で部を参照できるようにしました。
+* `@<chapref>{}`で部を参照できるようにしました。
 
 ### htmlbuilder
 * 脚注から参照元の本文に戻れるようにしました。
 * HTMLコメント内でハイフンのエスケープをするようにしました。
 * id属性をHTML規格に合わせて正規化するようにしました。
+* layoutファイルからセクションタイトル一覧（`toc`）を参照できるようにしました。
+* layoutファイルから前後の章のリンク（`prev_chapter`, `next_chapter`）を参照できるようにしました。
 
 ### latexbuilder
 * コラムを目次に含めるようにしました。
