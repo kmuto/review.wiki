@@ -1,6 +1,6 @@
 (in English: [[NEWS]])
 
-# Version 1.3.0の主な変更点（2014-06-29）
+# Version 1.3.0の主な変更点
 
 ## 全般
 * カタログファイル（CHAPS/PREDEF/POSTDEF/PART）の代わりにcatalog.ymlを使用できるようにしました。
