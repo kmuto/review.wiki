@@ -5,8 +5,11 @@
 ## 全般
 * カタログファイル（CHAPS/PREDEF/POSTDEF/PART）の代わりにcatalog.ymlを使用できるようにしました。
 * コラムを参照する `@<column>{}` を追加しました。
+* セーフモード（環境変数 `REVIEW_SAFE_MODE` の設定）を追加しました。
 
 ## コマンド
+* 同じバージョンのreview-compileを使用するようにしました。
+
 ### review-pdfmaker
 * ビルド用の一時ディレクトリを削除するようにしました。
 * 途中でエラーが発生した場合に動作を停止するようにしました。
@@ -17,6 +20,7 @@
 
 ### review-epubmaker
 * review-empumaker-ngから名称を変更しました。旧review-epubmakerはreview-epubmaker-legacyに名称を変更しました。
+* EPUBに同梱する画像の指定に関する `verify_target_images` と `force_include_images` オプションを追加しました。
 
 ## Builders
 * `@<chapref>{}` で部を参照できるようにしました。
@@ -26,11 +30,12 @@
 * HTMLコメント内でハイフンのエスケープをするようにしました。
 ### latexbuilder
 * コラムを目次に含めるようにしました。
+* graph記法で使用する画像の形式をPDFに変更しました。
 
 ## コントリビュータ
 * @kazutomi さん
-* @zunda さん
 * @dmiyakawa さん
+* @zunda さん
 
 # Version 1.2.0の主な変更点
 
