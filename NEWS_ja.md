@@ -46,9 +46,9 @@
 * graph記法で使用する画像の形式をPDFに変更しました。
 
 ## コントリビュータ
-* @kazutomi さん
-* @dmiyakawa さん
-* @zunda さん
+* kazutomi さん
+* dmiyakawa さん
+* zunda さん
 
 # Version 1.2.0の主な変更点
 
