@@ -5,10 +5,12 @@
 ## 全般
 * カタログファイル（CHAPS/PREDEF/POSTDEF/PART）の代わりにcatalog.ymlを使用できるようにしました。
 * コラムを参照する`@<column>{}`を追加しました。
+* `@<chapref>{}`で部を参照できるようにしました。
 * セーフモード（環境変数`REVIEW_SAFE_MODE`の設定）を追加しました。
 * *.reのファイルは必ずカタログファイルと同じ階層に置くことにしました。
 * config.rbを使った設定を廃止しました。
 * 文書ディレクトリ内にあるlib/review/以下のファイルの読み込み機能を廃止しました。
+* 付録の見出し表記を指定する設定`appendix_format`（arabic, roman, alphaを指定）を追加しました。
 
 ## コマンド
 * 同じバージョンのreview-compileを使用するようにしました。
@@ -32,8 +34,6 @@
 * EPUBに同梱する画像の指定に関する`verify_target_images`と`force_include_images`オプションを追加しました。
 
 ## Builders
-* `@<chapref>{}`で部を参照できるようにしました。
-
 ### htmlbuilder
 * 脚注から参照元の本文に戻れるようにしました。
 * HTMLコメント内でハイフンのエスケープをするようにしました。
