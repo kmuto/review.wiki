@@ -17,7 +17,7 @@
 * Add `--version` to display the version.
 
 ### review-compile
-* Add --catalogfile` to set a catalog file.
+* Add `--catalogfile` to set a catalog file.
 
 ### review-pdfmaker
 * Remove tmpdir for build.
