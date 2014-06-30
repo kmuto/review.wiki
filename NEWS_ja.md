@@ -34,6 +34,7 @@
 * EPUBに同梱する画像の指定に関する`verify_target_images`と`force_include_images`オプションを追加しました。
 
 ## Builders
+
 ### htmlbuilder
 * 脚注から参照元の本文に戻れるようにしました。
 * HTMLコメント内でハイフンのエスケープをするようにしました。
