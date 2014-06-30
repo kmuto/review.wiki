@@ -1,5 +1,10 @@
 Welcome to the Re:VIEW Wiki!
 
+h3. 更新情報
+
+* [[NEWS]]
+* [[NEWS_ja]]
+
 h3. Mailing List (メーリングリスト)
 
 * [[Re:VIEW list]]
