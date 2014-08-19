@@ -27,6 +27,11 @@ h3. Tools
 * [[miモード|http://seuzo.net/entry/2012/02/21/222036]]
 * [[VirtualBox環境イメージ|http://d.kmuto.jp/20130811.html#p01]]
 
+h3. Who use Re:VIEW
+
+* [[Who use it|WhoUseIt]]
+* [[利用実績|WhoUseIT_ja]]
+
 h3. TODO
 
  * gem版2.0リリース
