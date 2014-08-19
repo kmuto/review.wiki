@@ -30,7 +30,7 @@ h3. Tools
 h3. Who use Re:VIEW
 
 * [[Who use it|WhoUseIt]]
-* [[利用実績|WhoUseIT_ja]]
+* [[利用実績]]
 
 h3. TODO
 
