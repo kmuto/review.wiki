@@ -38,6 +38,11 @@
 ### idgxmlbuilder
 * Provide warning message if image couldn't be found.
 
+### latexbuilder
+* Change layout file name from 'review.tex.erb' to 'layout.tex.erb'.
+* add 'contact' for colophon in config.yml.
+* add 'pbl'(publisher) for colohpon in config.yml. You can use both 'prt' and 'pbl'.
+
 ### pdfmaker
 * Support locale file.
 * Add colophon_order option.
