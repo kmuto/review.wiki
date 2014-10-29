@@ -11,13 +11,16 @@
 * Add Installation, Resources and Links on README.rdoc
 
 ## Commands
+
 ### review-epubmaker
 * Keep 1st stage temporary directory when debug is true.
 * Support cover_linear option.
+
 ### review-catalog-converter
 * Add new command which converts traditional catalog files into catalog.yml.
 
 ## Builders and Makers
+
 ### markdownbuilder
 * Improve compatibility with GitHub Flavored Markdown.
 * Add blank line before/after headline.
@@ -25,16 +28,20 @@
 * Support footnote notation.
 * Add indepimate notation.
 * Display nondisplayed image caption.
+
 ### htmlbuilder
 * Provide warning message if image couldn't be found.
 * Change layout file name from 'layout.erb' to 'layout.html.erb'.
 * Compile caption of emlist/emlistnum/cmd notation.
 * Compile title notation.
+
 ### idgxmlbuilder
 * Provide warning message if image couldn't be found.
+
 ### pdfmaker
 * Support locale file.
 * Add colophon_order option.
+
 ### epubmaker
 * Add epub:type='cover' attribute in cover file when it is EPUB3.
 * Escape special HTML characters to entities in toc view.
