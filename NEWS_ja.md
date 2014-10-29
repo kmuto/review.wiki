@@ -1,7 +1,6 @@
 (in English: [[NEWS]])
 
 # Version 1.4.0の主な変更点
-
 ## 全般
 * bib記法のIDを正規化しました。
 * POSTDEFファイルとcatalog.ymlのPOSTDEFセクションの挙動を合わせました。
@@ -11,7 +10,6 @@
 * README.rdocにInstallation, Resources, Linksの情報を追加しました。
 
 ## コマンド
-
 ### review-epubmaker
 * debugがtrueのときに、第一階層の一時ディレクトリを保持するようにしました。
 * cover_linearオプションをサポートしました。
@@ -20,7 +18,6 @@
 * 従来のカタログファイルをcatalog.ymlに変換するコマンドを追加しました。
 
 ## Builders and Makers
-
 ### markdownbuilder
 * GitHub Flavored Markdownとの互換性を向上させました。
 * Headlineの前後にブランクを挿入しました。
@@ -47,9 +44,9 @@
 * 見出し含まれるHTMLの特殊文字をエスケープしました。
 
 ## コードコントリビュータ
-* suzuki
-* vvakame
-* eiel
+* suzuki さん
+* vvakame さん
+* eiel さん
 
 # Version 1.3.0の主な変更点
 
