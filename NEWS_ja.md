@@ -11,13 +11,16 @@
 * README.rdocにInstallation, Resources, Linksの情報を追加しました。
 
 ## コマンド
+
 ### review-epubmaker
 * debugがtrueのときに、第一階層の一時ディレクトリを保持するようにしました。
 * cover_linearオプションをサポートしました。
+
 ### review-catalog-converter
 * 従来のカタログファイルをcatalog.ymlに変換するコマンドを追加しました。
 
 ## Builders and Makers
+
 ### markdownbuilder
 * GitHub Flavored Markdownとの互換性を向上させました。
 * Headlineの前後にブランクを挿入しました。
@@ -25,16 +28,20 @@
 * footnote記法を追加しました。
 * indepimage記法を追加しました。
 * 表示されていなかった画像のキャプションを表示するようにしました。
+
 ### htmlbuilder
 * 画像ファイルが見つからないときに警告を出すようにしました。
 * レイアウトファイル名を'layout.erb'から'layout.html.erb'に変更しました。
 * emlist/emlistnum/cmdのキャプションをコンパイルするようにしました。
 * title記法をコンパイルするようにしました。
+
 ### idgxmlbuilder
 * 画像ファイルが見つからないときに警告を出すようにしました。
+
 ### pdfmaker
 * ロケールファイルを使用できるようにしました。
 * colophon_orderオプションを追加しました。
+
 ### epubmaker
 * EPUB3のときのカバーファイルにepub:type='cover'属性を追加しました。
 * 見出し含まれるHTMLの特殊文字をエスケープしました。
