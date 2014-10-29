@@ -4,7 +4,7 @@
 
 ## In general
 * Normalize ID in bib notation.
-* Fix compatibility between POSTDEF file and POSTDEF section in catalog.yml
+* Fix compatibility between POSTDEF file and POSTDEF section in catalog.yml.
 * Add APPENDIX section into catalog.yml.
 * Remove implicit settings of prefaces, appendix and postscripts.
 * Refactor code and test cases.
