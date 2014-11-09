@@ -18,6 +18,7 @@ h3. Documents
 * [[config.yml]]
 * [[catalog.yml]]
 * [[画像ファイルの扱い|ImagePath]]
+* [[Wikipedia Re:VIEW|https://ja.wikipedia.org/wiki/Re:VIEW]]
 
 h3. Tools
 
@@ -35,7 +36,6 @@ h3. Who use Re:VIEW
 h3. TODO
 
  * gem版2.0リリース
- * ガイドブック制作・廉価販売
  
 h4. post 1.0
 
