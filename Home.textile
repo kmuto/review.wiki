@@ -11,8 +11,8 @@ h3. Mailing List (メーリングリスト)
 
 h3. Documents （文書）
 
-* [[quickstart.rdoc|https://github.com/kmuto/review/blob/master/doc/quickstart.md]]
-* [[format.rdoc|https://github.com/kmuto/review/blob/master/doc/format.md]]
+* [[quickstart.md|https://github.com/kmuto/review/blob/master/doc/quickstart.md]]
+* [[format.md|https://github.com/kmuto/review/blob/master/doc/format.md]]
 * [[note for ReVIEW format spec]]
 * [[ReVIEW-ePUBMakerの仕組み|epubmaker]]
 * [[config.yml]]
