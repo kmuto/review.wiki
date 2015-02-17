@@ -19,6 +19,7 @@ h3. Documents （文書）
 * [[catalog.yml]]
 * [[画像ファイルの扱い|ImagePath]]
 * [[Wikipedia Re:VIEW|https://ja.wikipedia.org/wiki/Re:VIEW]]
+* [[Syntax Highlighting]]
 
 h3. Tools （ツール）
 
