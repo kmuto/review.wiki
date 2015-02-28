@@ -34,7 +34,7 @@
 * Fix MathML error in ``HTMLBuilder#texequation``.
 
 ### idgxmlbuilder
-*  Stop providing a index for @<ttb>.
+*  Stop providing a index for ``@<ttb>``.
 
 ### latexbuilder
 * Fix ``@<table>`` to refer the table on another chapter.
