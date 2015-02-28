@@ -1,5 +1,65 @@
 (in English: [[NEWS]])
 
+# Version 1.5.0の主な変更点
+## 全般
+* config.ymlに設定項目を追加しました。
+* ``@<hd>``で付録の表記を正しく参照できるようにしました。
+* 浅いレベルのコラムを参照できない問題を修正しました。
+* i18n.ymlの項目を追加しました。
+* ``ReVIEW::Book::Base.load_default``を廃止しました。
+* ``@<imgref>``記法を追加しました。
+* サンプルのRakefileにpdf/epub/cleanタスクを追加しました。
+* ドキュメントのフォーマットをRDocからMarkdownに変更しました。
+* 「Re:VIEW Quick Start Guide」を追加しました。
+* ``@<hd>``でidが一意なターゲットを指定するときに``|``を省略できるようにしました。
+* リストのハイライト表示のときに言語を指定できるようにしました。
+* 「Re:VIEW Format Guide」を追加しました。
+* ハイライトを使うときのconfig.ymlの設定名として``highlight``を追加しました。
+
+## Command
+### review-epubmaker
+* config.ymlの``toc``をサポートしました。
+
+### review-init
+* ディレクトリが存在しているときでも実行できる``--force``オプションを追加しました。
+
+### review-vol
+* ``--yaml``オプションを追加しました。
+
+## Builders and Makers
+### markdownbuilder
+* ``list_header()``と``list_body()``を追加しました。
+
+### htmlbuilder
+* ``HTMLBuilder#texequation``のMathMLのエラーを修正しました。
+
+### idgxmlbuilder
+* ``@<ttb>``の``index``タグを廃止しました。
+
+### latexbuilder
+* ``@<table>``で他の章のテーブルを参照できるようにしました。
+* listings packageによるハイライトをサポートしました。
+
+### pdfmaker
+* LaTeXツールがないときにエラーを出すようにしました。
+* config.ymlの``tocfile``をサポートしました。
+* すでにPDFファイルが存在しているときに削除するようにしました。
+* config.ymlの``dvicommand``と``dvioptions``をサポートしました。
+* config.ymlの``texoptions``をサポートしました。
+* ``sty/*.fd``や``sty/*.cls``を読み込むようにしました。
+* TeXの処理フックを追加しました。
+
+### epubmaker
+* MathMLのサポートを改善しました。
+* ダミーの``<li>``要素を見せないようにしました。
+* config.ymlにツリー構造を導入しました。
+
+## コードコントリビュータ
+* akinomurasameさん
+* gfxさん
+* krororoさん
+* orangainさん
+
 # Version 1.4.0の主な変更点
 ## 全般
 * bib記法のIDを正規化しました。
