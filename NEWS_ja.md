@@ -16,7 +16,7 @@
 * 「Re:VIEW Format Guide」を追加しました。
 * ハイライトを使うときのconfig.ymlの設定名として``highlight``を追加しました。
 
-## Command
+## コマンド
 ### review-epubmaker
 * config.ymlの``toc``をサポートしました。
 
