@@ -1,6 +1,9 @@
 -> [[NEWS_ja]]
 
 # version 1.5.0
+## Notice
+To support language parameter for syntax highlighting, if you use review-ext.rb to extend code block markup such as //list and //emlist, you should fix it (if you don't use review-ext.rb, you don't have to do anything).
+
 ## In general
 * Add default properties in config.yml
 * Fix appendix format with ``@<hd>``.
@@ -48,6 +51,8 @@
 * Add parameters ``texoptions`` in config.yml.
 * Load ``sty/*.fd`` and ``sty/*.cls``
 * Provide hooks before/after TeX compiling.
+* remove dependency on sed command
+* raise errors and stop building when LaTeX command failed
 
 ### epubmaker
 * Improve to support of MathML.
