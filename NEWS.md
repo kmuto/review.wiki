@@ -45,7 +45,7 @@ To support language parameter for syntax highlighting, if you use review-ext.rb 
 
 ### pdfmaker
 * Raise errors if no LaTeX tools are installed.
-* Support ``tocfile`` in config.yml.
+* Support ``toctitle`` in config.yml.
 * Remove a PDF file if already exists.
 * Add parameters ``dvicommand`` and ``dvioptions`` in config.yml.
 * Add parameters ``texoptions`` in config.yml.
