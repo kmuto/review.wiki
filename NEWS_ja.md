@@ -45,7 +45,7 @@
 
 ### pdfmaker
 * LaTeXツールがないときにエラーを出すようにしました。
-* config.ymlの``tocfile``をサポートしました。
+* config.ymlの``toctitle``をサポートしました。
 * すでにPDFファイルが存在しているときに削除するようにしました。
 * config.ymlの``dvicommand``と``dvioptions``をサポートしました。
 * config.ymlの``texoptions``をサポートしました。
