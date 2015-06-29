@@ -1,5 +1,51 @@
 -> [[NEWS_ja]]
 
+# Version 1.5.1
+
+## In general
+* Stop supporting Ruby 1.8.7
+* Enable to set default language for code highlighting (#403)
+* Use I18n in inline ``@<hd>`` chap (#420)
+* Support highlighting and lang option in ``//source``
+
+## Bug Fix
+* Fix ``@<hd>`` to detect the target header-index in the middle of indexes (#400)
+* Fix epubmaker to escape pathname includes whitespace (#398)
+* Fix ``Builder#get_chap`` to return formatted appendix name correctly (#405)
+* Fix missing listing name when using syntax highlighting (#418)
+* Fix i18n to merge settings correctly (#423)
+* Fix epubmaker to match coverimage strictly (#417)
+* Fix htmlversion when epubversion == 3 (#433)
+
+## Commands
+
+### review-init
+* Add option to create locale.yml (#425)
+
+## Builders and Makers
+
+### htmlbuilder
+* Markup section number by span (#415)
+
+### latexbuilder
+* Support config["conver"]
+
+### pdfmaker
+* Support file insertion (same as EPUBMaker)
+
+### epubmaker
+
+* Add toc property to config.yml (#413)
+
+## Code contributors
+
+* keiji
+* orangain
+* akinomurasame
+* krororo
+* masarakki
+
+
 # version 1.5.0
 ## Notice
 To support language parameter for syntax highlighting, if you use review-ext.rb to extend code block markup such as //list and //emlist, you should fix it (if you don't use review-ext.rb, you don't have to do anything).
