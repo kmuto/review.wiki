@@ -1,6 +1,6 @@
 -> [[NEWS_ja]]
 
-# Version 1.5.1
+# Version 1.6.0
 
 ## In general
 * Stop supporting Ruby 1.8.7
