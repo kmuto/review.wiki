@@ -28,14 +28,14 @@
 * Markup section number by span (#415)
 
 ### latexbuilder
-* Support config["conver"]
+* Support ``config["conver"]``
 
 ### pdfmaker
 * Support file insertion (same as EPUBMaker)
 
 ### epubmaker
 
-* Add toc property to config.yml (#413)
+* Add ``toc`` property to config.yml (#413)
 
 ## Code contributors
 
