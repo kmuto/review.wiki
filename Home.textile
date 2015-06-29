@@ -2,8 +2,8 @@ Welcome to the Re:VIEW Wiki!
 
 h3. What's New? （更新情報）
 
-* [[NEWS]]
-* [[NEWS_ja]]
+* [NEWS](https://github.com/kmuto/review/blob/master/doc/NEWS.md)
+* [NEWS_ja](https://github.com/kmuto/review/blob/master/doc/NEWS.ja.md)
 
 h3. Mailing List (メーリングリスト)
 
