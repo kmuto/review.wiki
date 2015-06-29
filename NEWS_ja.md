@@ -1,6 +1,6 @@
 (in English: [[NEWS]])
 
-# Version 1.5.1の主な変更点
+# Version 1.6.0の主な変更点
 
 ## 全般
 * Ruby 1.8.7のサポートを終了しました
