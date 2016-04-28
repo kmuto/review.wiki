@@ -13,7 +13,11 @@ h3. Documents （文書）
 
 * [[quickstart.md|https://github.com/kmuto/review/blob/master/doc/quickstart.md]] / [[quickstart.ja.md|https://github.com/kmuto/review/blob/master/doc/quickstart.ja.md]]
 * [[format.ja.md|https://github.com/kmuto/review/blob/master/doc/format.ja.md]]
+* [[format.ja.md|https://github.com/kmuto/review/blob/master/doc/format.ja.md]]
 * [[note for ReVIEW format spec]]
+* [[customize_epub.ja.md|https://github.com/kmuto/review/blob/master/doc/customize_epub.ja.md]]
+* [[writing_vertical.ja.md|https://github.com/kmuto/review/blob/master/doc/writing_vertical.ja.md]]
+* [[pdfmaker.ja.md|https://github.com/kmuto/review/blob/master/doc/pdfmaker.ja.md]]
 * [[ReVIEW-ePUBMakerの仕組み|epubmaker]]
 * [[config.yml]]
 * [[catalog.yml]]
