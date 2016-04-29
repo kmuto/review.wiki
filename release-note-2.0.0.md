@@ -1,6 +1,7 @@
 # Version 2.0.0
 
 ## New Features
+* Load `./config.yml` if exists ([#477])
 * Add webmaker ([#498])
 * config.yml: Add ``review_version`` ([#276], [#539], [#545])
    * Raise error when configuration file has no review_version property.
@@ -152,6 +153,7 @@
 * Update quickstart.ja
 
 ## Code contributors
+* [@arikui1911](https://github.com/arikui1911)
 
 [#224]: https://github.com/kmuto/review/issues/224
 [#240]: https://github.com/kmuto/review/issues/240
