@@ -15,6 +15,7 @@
     * default value of image_scale2width is true, but the value in test is false
 * Support ebpaj format. ([#251], [#429])
 * Enable `inline_column` to refer other's column. ([#333])
+* Refer to column in another chapter with `@<ref>`. ([#476])
 * Migrate platex to uplatex ([#541])
 * Add ReVIEW::YAMLLoader ([#518])
 * Add direction in default setting ([#508])
@@ -42,6 +43,7 @@
     * %pDW (double-width arabic number) in i18n number format.
 * Accept multiple YAML configurations using inherit parameter. ([#511])
 * PDFMaker: support history instead of pubhistory in config ([#566])
+* review-compile: use config.yml as default. ([#479])
 
 ## Breaking Changes
 * Delete backward compatibility of 'prt'.  ([#593])
@@ -57,6 +59,7 @@
     * `発行所` is `pbl`.
 * Obsolete `appendix_format` ([#609])
 * Remove `-a/--all` option from review-compile ([#481])
+* Remove obsolete legacy epubmaker
 
 ## Bug Fixes
 * Escape html correctly. ([#589], [#591])
@@ -127,49 +130,28 @@
 * LATEXBuilder: use `\reviewunderline` instead of `\Underline`  ([#408])
 * HTMLBuilder: use `class` instead of `width` for `//image[scale=XXX]`  ([#482], [#372])
 * Add `name_of` and `names_of` method into Configure class to take 'name' attribute value. ([#534])
-
-## Docs
-* README: rdoc -> md ([#610])
-
-## Code contributors
-
-## ???
-* Add note about writing vertical document
-* Update quickstart.ja
-* Remove obsolete legacy epubmaker
-* https://github.com/kmuto/review/issues/338
-* ReVIEW::Configure: add default attributes for LATEXBuilder
-    When an (old) content doesn't have such attributes, Re:VIEW failed.
-* replace YAMLLoader
-    use YAMLLoader to load config.yml
-* change prefix -> opf_prefix.
-* replace `recursive_load_yaml` with `YAMLLoader`. support `REVIEW_PATH` placeholder in inherit parameter.
-* bin/review-preproc: load review-preproc-ext.rb if it exists, to overwrite review-preproc.
-* Provide review-preproc-ext.rb feature for review-preproc.
-* ReVIEW::Converter.new uses Builder object, not name of builder(String).
-    * remove `load_builder` method from ReVIEW::Converter.
-    * easy to pass parameters to Builder object.
-* ReVIEW::Book::Part.new: support initial value of io, same as Chapter.new
-* Chapter and Part: do not use lazy loading
+* EPUBMaker: reflected colophon_order. ([#460])
+* TOCParser: ([67014a65411e3a3e5e2c57c57e01bee1ad18efc6])
+    * remove unused method display_label
+    * remove TOCRoot
+    * refactor signiture of Chapter.new and Paragraph.new
+* TOCPrinter: remove IDGTOCPrinter. ([#486])
+* Add new methods: Book#catalog=(catalog) and Catalog.new(obj) ([93691d0e2601eeb5715714b4fb92840bb3b3ff8b])
+* Chapter and Part: do not use lazy loading. ([#491])
     * Chapter.new and Part.new: read file and set @content immediately
     * Compilable#title: use @content instead of self.open
     * Compilable#size: use @content instead of load file.
     * Compilable#open: do not use File.open
     * TOCParser.parse: use Chapter#content instead of Chapter#open
-* add new methods: Book#catalog=(catalog) and Catalog.new(obj)
-* remove unused methods: check_ruby_syntax and spawn
-* review-index: remove useless begin-rescue clause
-* TOCParser: remove unused method display_label
-* TOCPrinter: remove IDGTOCPrinter
-* TOCParser: remove TOCRoot
-* TOCParser: refactor signiture of Chapter.new and Paragraph.new
-       Chapter.new(label, id, path, page_metric)
-       -> Chapter.new(label, chap)
-       Paragraph.new(page_metric)
-       -> Paragraph.new(chap)
-* EPUBMaker: reflected colophon_order
-* review-compile: use config.yml as default
-* builder: refer to column in another chapter with `@<ref>`
+* change prefix -> opf_prefix. ([2bbedaa2be03692cba5c4985b561ee2553bf1521])
+
+## Docs
+* README: rdoc -> md ([#610])
+* Fix document in EN ([#588])
+* Add note about writing vertical document
+* Update quickstart.ja
+
+## Code contributors
 
 [#224]: https://github.com/kmuto/review/issues/224
 [#240]: https://github.com/kmuto/review/issues/240
@@ -181,10 +163,13 @@
 [#408]: https://github.com/kmuto/review/issues/408
 [#429]: https://github.com/kmuto/review/issues/429
 [#436]: https://github.com/kmuto/review/issues/436
+[#460]: https://github.com/kmuto/review/issues/460
+[#479]: https://github.com/kmuto/review/issues/479
 [#481]: https://github.com/kmuto/review/issues/481
 [#482]: https://github.com/kmuto/review/issues/482
 [#486]: https://github.com/kmuto/review/issues/486
 [#487]: https://github.com/kmuto/review/issues/487
+[#491]: https://github.com/kmuto/review/issues/491
 [#493]: https://github.com/kmuto/review/issues/493
 [#494]: https://github.com/kmuto/review/issues/494
 [#497]: https://github.com/kmuto/review/issues/497
@@ -196,6 +181,7 @@
 [#509]: https://github.com/kmuto/review/issues/509
 [#511]: https://github.com/kmuto/review/issues/511
 [#513]: https://github.com/kmuto/review/issues/513
+[#518]: https://github.com/kmuto/review/issues/518
 [#520]: https://github.com/kmuto/review/issues/520
 [#523]: https://github.com/kmuto/review/issues/523
 [#528]: https://github.com/kmuto/review/issues/528
@@ -231,6 +217,7 @@
 [#580]: https://github.com/kmuto/review/issues/580
 [#582]: https://github.com/kmuto/review/issues/582
 [#587]: https://github.com/kmuto/review/issues/587
+[#588]: https://github.com/kmuto/review/issues/588
 [#589]: https://github.com/kmuto/review/issues/589
 [#591]: https://github.com/kmuto/review/issues/591
 [#592]: https://github.com/kmuto/review/issues/592
@@ -243,5 +230,6 @@
 [#604]: https://github.com/kmuto/review/issues/604
 [#609]: https://github.com/kmuto/review/issues/609
 [#610]: https://github.com/kmuto/review/issues/610
-
-
+[93691d0e2601eeb5715714b4fb92840bb3b3ff8b]: https://github.com/kmuto/review/commit/93691d0e2601eeb5715714b4fb92840bb3b3ff8b
+[2bbedaa2be03692cba5c4985b561ee2553bf1521]: https://github.com/kmuto/review/commit/2bbedaa2be03692cba5c4985b561ee2553bf1521
+[67014a65411e3a3e5e2c57c57e01bee1ad18efc6]: https://github.com/kmuto/review/commit/67014a65411e3a3e5e2c57c57e01bee1ad18efc6
