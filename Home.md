@@ -12,6 +12,7 @@ Welcome to the Re:VIEW Wiki!
 
 * Re:VIEW Quick Start Guide ([en](https://github.com/kmuto/review/blob/master/doc/quickstart.md) / [ja](https://github.com/kmuto/review/blob/master/doc/quickstart.ja.md))
 * Re:VIEW Format Guide ([en](https://github.com/kmuto/review/blob/master/doc/format.md) / [ja](https://github.com/kmuto/review/blob/master/doc/format.ja.md))
+    * Re:VIEW Format for InDesign XML ([ja](https://github.com/kmuto/review/blob/master/doc/format_idg.ja.md)) 
 * [[note for ReVIEW format spec]]
 * Customize EPUB for local guideline ([ja](https://github.com/kmuto/review/blob/master/doc/customize_epub.ja.md))
 * Using Vertical Writing (experimental) ([ja](https://github.com/kmuto/review/blob/master/doc/writing_vertical.ja.md))
