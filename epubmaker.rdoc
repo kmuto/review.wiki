@@ -1,4 +1,4 @@
-= ReVIEW-ePUBMakerの仕組み
+= Re:VIEW-EPUBMakerの仕組み
 (ここに記述している内容は、現時点ではスタンドアロン実装の review-epubmaker のことではなく review-epubmaker-ng の実装についてです。動作互換性の確認がとれたところで移行する予定です)
 
 == コマンドライン
