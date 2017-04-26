@@ -23,6 +23,7 @@ Welcome to the Re:VIEW Wiki!
 * How to search Images ([[ja|ImagePath]])
 * Re:VIEW on Wikipedia ([ja](https://ja.wikipedia.org/wiki/Re:VIEW))
 * [[Syntax Highlighting]]
+* C89 初めてのRe:VIEW v2 ([ja](https://github.com/TechBooster/C89-FirstStepReVIEW-v2]))
 
 ### Tools （ツール）
 
