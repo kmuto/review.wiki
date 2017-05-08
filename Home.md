@@ -31,6 +31,7 @@ Welcome to the Re:VIEW Wiki!
 * [秀丸マクロ(review-hidemaru)](https://github.com/kmuto/review-hidemaru)
 * [CotEditorマクロ(review-coteditor](https://github.com/kmuto/review-coteditor)
 * [miモード](http://seuzo.net/entry/2012/02/21/222036)
+* [AtomのRe:VIEWサポート](https://atom.io/packages/language-review)
 * [Dockerイメージ](https://hub.docker.com/r/vvakame/review/)
 * [VirtualBox環境イメージ](http://d.kmuto.jp/20130811.html#p01)
 
