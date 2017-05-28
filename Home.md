@@ -2,7 +2,7 @@ Welcome to the Re:VIEW Wiki!
 
 ### What's New? （更新情報）
 
-* NEWS  ([en](https://github.com/kmuto/review/blob/master/doc/NEWS.md) / [ja](https://github.com/kmuto/review/blob/master/doc/NEWS.ja.md))
+* NEWS  ([en](https://github.com/kmuto/review/blob/master/NEWS.md) / [ja](https://github.com/kmuto/review/blob/master/NEWS.ja.md))
 
 ### Mailing List (メーリングリスト)
 
