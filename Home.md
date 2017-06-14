@@ -33,7 +33,8 @@ Welcome to the Re:VIEW Wiki!
 * [miモード](http://seuzo.net/entry/2012/02/21/222036)
 * [AtomのRe:VIEWサポート](https://atom.io/packages/language-review)
 * [Dockerイメージ](https://hub.docker.com/r/vvakame/review/)、[WindowsでDocker+Re:VIEWを使う](https://github.com/vvakame/docker-review/blob/master/doc/windows-review.md)
-* [VirtualBox環境イメージ](http://d.kmuto.jp/20130811.html#p01)
+* [Markdown into Re:VIEW](https://github.com/takahashim/md2review)
+* [Sphinx to Re:VIEW](https://github.com/shirou/sphinxcontrib-reviewbuilder)
 
 ### Who use Re:VIEW（誰がRe:VIEWを使っているか）
 
