@@ -29,7 +29,7 @@ Welcome to the Re:VIEW Wiki!
 
 * [Emacsモード(review-el)](https://github.com/kmuto/review-el)
 * [秀丸マクロ(review-hidemaru)](https://github.com/kmuto/review-hidemaru)
-* [CotEditorマクロ(review-coteditor](https://github.com/kmuto/review-coteditor)
+* [CotEditorマクロ(review-coteditor)](https://github.com/kmuto/review-coteditor)
 * [miモード](http://seuzo.net/entry/2012/02/21/222036)
 * [AtomのRe:VIEWサポート](https://atom.io/packages/language-review)
 * [Dockerイメージ](https://hub.docker.com/r/vvakame/review/)、[WindowsでDocker+Re:VIEWを使う](https://github.com/vvakame/docker-review/blob/master/doc/windows-review.md)
