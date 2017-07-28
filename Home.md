@@ -4,10 +4,6 @@ Welcome to the Re:VIEW Wiki!
 
 * NEWS  ([en](https://github.com/kmuto/review/blob/master/NEWS.md) / [ja](https://github.com/kmuto/review/blob/master/NEWS.ja.md))
 
-### Mailing List (メーリングリスト)
-
-* [[Re:VIEW list]]
-
 ### Documents （文書）
 
 * Re:VIEW Quick Start Guide ([en](https://github.com/kmuto/review/blob/master/doc/quickstart.md) / [ja](https://github.com/kmuto/review/blob/master/doc/quickstart.ja.md))
