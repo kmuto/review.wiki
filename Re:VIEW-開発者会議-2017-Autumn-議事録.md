@@ -61,7 +61,7 @@
 - 源ノ明朝とか出てきてウェイトとかいろいろ
 - weight(DTP 読み), series(TeX 読み)
 - 仮想フォント持たせる？→商業印刷だと絶対フォント名使ってる。Ryumin とか1 つ 1 つ付けてる RyuminPr6N-Light
-- 源の明朝/ゴシックの多ウェイトを対応したい？ vf と tfm 提供が必要？ →全部セットだと GB オーダー？ JP だけならもうちょっと現実的な量に。gem には入れない。tltex.jp とかに入れちゃう？ともかくどこかに公開してそれをユーザーなりDocker なりが使う。それ用の sty を用意 →tltex.jp 公開など含め munepi&ptypoさん？
+- 源ノ明朝/ゴシックの多ウェイトを対応したい？ vf と tfm 提供が必要？ →全部セットだと GB オーダー？ JP だけならもうちょっと現実的な量に。gem には入れない。tltex.jp とかに入れちゃう？ともかくどこかに公開してそれをユーザーなりDocker なりが使う。それ用の sty を用意 →tltex.jp 公開など含め munepi&ptypoさん？
 
 - lmodern は有効に（もうした）
 - 絵文字使いたい！寿司！ GitHub で対応してるのは対応したい。まじめに tfm/vfが必要。けっこう大変(プロレベル。ボランタリーだときびしい)。=>LuaLaTeXでいけるか？すべてカバーしようとするとやっぱり大変そう
@@ -73,7 +73,7 @@
     - シンタックスハイライト→rouge でやってる
 - Sphinx だと framed でやってる
     - ① とか打ちたい、吹き出し入れたい
-- listnum. Emlistnum 開始番号は//frstlinenum[]があるよ
+- listnum. Emlistnum 開始番号は`//frstlinenum[]`があるよ
 - 「/」文字列のある部を直接 catalog.yml に入れると/以前が消える
 - コラムの囲みがつらい(framed)
 - ページ跨ぎが怪しい（仕様）→tcolorbox のほうがいい(挙動安定)
@@ -139,9 +139,9 @@
 - LATEXBuilder に pageref がほしい #836
     - EPUB との問題はあるが、TeX だとよくあるケース → edipub にはページ参照
         - p.□ とか(latex2html)
-- EPUB: “[link]” : //label[〜] =={ID} 〜
+- EPUB: “[link]” : `//label[〜]` `=={ID}` 〜
 - 紙用だけでいいんでは。EPUB はあきらめろで
-- `@<pageref>{label, alternative 文字列}` alt がなかったら[link]です or 死ぬ
+- `@<pageref>{label, alternative 文字列}` alt がなかったら`[link]です` or 死ぬ
 - label/href で参照関係を作るとき、EPUB と LaTeX で挙動が違う #835
     - ロジックを修正する必要
 - LATEXBuilder だけ、source に caption がないと怒られる #834
@@ -154,7 +154,7 @@
     - ●テーマ選択
 - PDF 作成時に LuaTeX 用の TeX 文書が作成されない #451
     - ●テーマ選択
-- latexbuilder の includegraphics を使っているところで、オプションの指定が必要になりそう #791
+- latexbuilder の `\includegraphics` を使っているところで、オプションの指定が必要になりそう #791
     - どうしようかな→なくても大丈夫？
 - 縦書き PDF 出力時、著者欄が横書きのままになる #695
     - どうしよう
@@ -163,7 +163,7 @@
     - ルビパッケージが必要
 - pxrubrica を入れてしまえばよろしい（TeXLive2017 には入ってた。deb はどうだろう？）
 - jlisting.sty の入手はひとてま必要？ #635
-    - plistings がいいのでは
+    - [plistings](https://github.com/h-kitagawa/plistings) がいいのでは
 - highlight を Rouge に変更？ #485
     - 対処済み？→対処しているのでは close
 
@@ -173,13 +173,13 @@
     - なんかいい方法ない？→継続
 - should add CSS directory? #631
     - 入れよう。css フォルダ決め打ち、`<style>`で辞書順?→配列に読み込む
-        - パラメータで cssdir:を用意しますかね
+        - パラメータで `cssdir:` を用意しますかね
 - デザインテンプレートがほしい。テーマが切り替えられるといいね
 - HTML における id 固有性を re 単位ではなくドキュメント全体に適用する #551
 - 実はいらないかも? もっと必要になったら…かな
     - さてどうするか。normalizer が必要になりそう
 - epub 出力で texequation で記号が使えない #319
-    - 画像化できるようにしたっけ→images に吐き出すのがびみょー→images/__math__/とか…
+    - 画像化できるようにしたっけ→images に吐き出すのがびみょー→ `images/__math__/` とか…
 
 ### ドキュメント関連
 
