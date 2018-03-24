@@ -34,5 +34,4 @@ Welcome to the Re:VIEW Wiki!
 
 ### Who use Re:VIEW（誰がRe:VIEWを使っているか）
 
-* [[Who use it|WhoUseIt]]
 * [[利用実績]]
