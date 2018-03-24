@@ -1,5 +1,3 @@
-Welcome to the Re:VIEW Wiki!
-
 ### What's New? （更新情報）
 
 * NEWS  ([en](https://github.com/kmuto/review/blob/master/NEWS.md) / [ja](https://github.com/kmuto/review/blob/master/NEWS.ja.md))
@@ -18,7 +16,6 @@ Welcome to the Re:VIEW Wiki!
 * Re:VIEW catalog.yml Guide ([en](https://github.com/kmuto/review/blob/master/doc/catalog.md) / [ja](https://github.com/kmuto/review/blob/master/doc/catalog.ja.md))
 * How to search Images ([[ja|ImagePath]])
 * Re:VIEW on Wikipedia ([ja](https://ja.wikipedia.org/wiki/Re:VIEW))
-* [[Syntax Highlighting]]
 * C89 初めてのRe:VIEW v2 ([ja](https://github.com/TechBooster/C89-FirstStepReVIEW-v2]))
 
 ### Tools （ツール）
@@ -28,6 +25,8 @@ Welcome to the Re:VIEW Wiki!
 * [CotEditorマクロ(review-coteditor)](https://github.com/kmuto/review-coteditor)
 * [miモード](http://seuzo.net/entry/2012/02/21/222036)
 * [AtomのRe:VIEWサポート](https://atom.io/packages/language-review)
+* [Visual Studio Code拡張(vscode-language-review)](https://github.com/atsushieno/vscode-language-review/blob/master/README.md)
+* [Visual Studio Code拡張(ya-language-review)](https://github.com/erukiti/ya-language-review)
 * [Dockerイメージ](https://hub.docker.com/r/vvakame/review/)、[WindowsでDocker+Re:VIEWを使う](https://github.com/vvakame/docker-review/blob/master/doc/windows-review.md)
 * [Markdown into Re:VIEW](https://github.com/takahashim/md2review)
 * [Sphinx to Re:VIEW](https://github.com/shirou/sphinxcontrib-reviewbuilder)
@@ -35,3 +34,6 @@ Welcome to the Re:VIEW Wiki!
 ### Who use Re:VIEW（誰がRe:VIEWを使っているか）
 
 * [[利用実績]]
+
+### Re:VIEW templates（Re:VIEW向けテンプレート）
+* [TechBoosterで利用しているRe:VIEWのテンプレート](https://github.com/TechBooster/ReVIEW-Template)
