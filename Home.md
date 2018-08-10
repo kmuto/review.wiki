@@ -4,6 +4,7 @@
 
 ### Documents （文書）
 
+* [Re:VIEW knowledge](https://review-knowledge-ja.readthedocs.io/)（知識データベース）
 * Re:VIEW Quick Start Guide ([en](https://github.com/kmuto/review/blob/master/doc/quickstart.md) / [ja](https://github.com/kmuto/review/blob/master/doc/quickstart.ja.md))
 * Re:VIEW Format Guide ([en](https://github.com/kmuto/review/blob/master/doc/format.md) / [ja](https://github.com/kmuto/review/blob/master/doc/format.ja.md))
     * Re:VIEW Format for InDesign XML ([ja](https://github.com/kmuto/review/blob/master/doc/format_idg.ja.md)) 
