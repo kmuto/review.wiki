@@ -1,5 +1,7 @@
 # Re:VIEW 開発者会議 2018 Autumn (開催前)
 
+- https://connpass.com/event/100084/
+
 * 日時: 9/20 19:00-
 * 場所: インプレス会議室
 * 参加者: suzuki, kmuto
