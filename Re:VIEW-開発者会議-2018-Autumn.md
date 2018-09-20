@@ -4,7 +4,7 @@
 
 * 日時: 9/20 19:00-
 * 場所: インプレス会議室
-* 参加者: suzuki, kmuto, vvakame, munepi,kdmsnr, kuboaki, takahashim, yyamane, k0miya,mhidaka
+* 参加者: suzuki, kmuto, vvakame, munepi,kdmsnr, kuboaki, takahashim, yyamane, k0miya, mhidaka
 
 ## 重点アジェンダ
 
@@ -81,3 +81,14 @@
 -- HTMLがプレゼン資料(ベース), PDFを教材(詰めてドキュメントとして読めるように)
 -- 同じ教材のリソースから作成
 -- ブロック要素用意してbeamerで吐くとか
+-- コンテンツは1つにまとめたい
+-- KeynoteのXMLから吐き出せばいけたり？ ppt2review?
+
+- 投げ銭？
+-- ThinkITでRe:VIEWを使用
+-- IssueHunt。Issueに投げ銭。PRを送った人にキャッシュバック
+-- OSSの持続性
+-- PayPalでいける。引き出しで所得税がかかる
+-- PR送り手8割、プロジェクト2割
+-- バウンティソースとか
+-- 今のところはいいかな
