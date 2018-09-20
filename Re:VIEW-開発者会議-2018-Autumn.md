@@ -4,9 +4,7 @@
 
 * 日時: 9/20 19:00-
 * 場所: インプレス会議室
-* 参加者: suzuki, kmuto, vvakame, munepi,kdmsnr, kuboaki, takahashim, yyamane
-
-k0miya,mhidaka
+* 参加者: suzuki, kmuto, vvakame, munepi,kdmsnr, kuboaki, takahashim, yyamane, k0miya,mhidaka
 
 ## 重点アジェンダ
 
@@ -20,18 +18,23 @@ k0miya,mhidaka
 
 ## リリースについて
 - スケジュール
-  - ベータ #1107
-  - リリース 10月末？ 11頭? 12月冬コミはあまり気にしなくてよいがあまりひっぱりたくもない
+  - ベータ #1107 技術書典がおわるまではきびしい。preview3で終わったら出す？ できればリリース1週間前くらいにRCandidate
+  - リリース 10月末・11頭。たぶん10/29末
 
 - 実装すべき機能
   - TeX: geometryにrevertかLayoutか #1090 #912 , PR #1076
-    jsbook+geometryでもいいじゃんという気がする。magを使うオプションを使うほうが悪い
-    Layout for jsbook自体はいいのではという感じだけどノド指定がないのでそれは入れてほしい
-    (派生クラスファイルを作る？？)
-  - review-init: ネットワーク取り込み #1102 #812 , PR #1105
-  - ファイルのライセンス #1093
-  - TeX: 全面表紙の実装 #1064
-  - TeX: デフォルトを印刷向きに #1032
+    (これもいらなくなる) jsbook+geometryでもいいじゃんという気がする。magを使うオプションを使うほうが悪い
+    geometryのお作法に合わせる必要が出てしまうが
+    jlreq+geometryで文字の本文サイズがおかしくなるかも？ geometry->サイズ変更をするとハマる。サイズ変更→geometryにすればよいが
+    (これはいらなくなる？) Layout for jsbook自体はいいのではという感じだけどノド指定がないのでそれは入れてほしい
+    ◎派生クラスファイルを作る？ review-jsbook.cls 版面計算をこっちでやる。左右天地指定。ベースQ数指定。この場合はgeometryは排除。ドキュメントオプションで指定する。Q,W,L,H フォント名指定も？ トンボまでやる？
+    紙面の大きさ(A5,B5,A4)、文字の大きさ(8pt〜1?pt)、行間を詰め気味にする、余白（上下左右）→munepiさん
+
+  - review-init: ネットワーク取り込み #1102 #812 , PR #1105→コードレビュー(takahashim)　リダイレクトに対応してないけどまぁいいか
+  - ファイルのライセンス #1093 RakefileとかはMITでいいのでは docはMIT。Sphinxだとcopyrightがファイル名に書いてある？そうでもない
+  - TeX: 全面表紙の実装 #1064 ←塗り足し付きのマクロも必要そう
+  - TeX: デフォルトを印刷向きに #1032 →デフォルトでトンボをつければ気づくのでは？ 何もしないと入稿用に
+　　　　　pdfmaker側に印刷・電子のオプション持たせる？ →documentoptionで与えるほうがいいのでは?
 
 - 修正可能?
   - TeX: 印刷所名による奥付デザイン崩れ #963
@@ -50,8 +53,8 @@ k0miya,mhidaka
 
 ## TeXスタイル
 
-- review-jsbook: LuaLaTeX向けに zw,zh置き換え? #451
-- review-jlreq: ちと時間ない。まだダメなところ多い
+- review-jsbook: LuaLaTeX向けに zw,zh置き換え? #451　エラーが出ないくらいまで。review-jsbookのほうでは対応しない
+- review-jlreq: ちと時間ない。まだダメなところ多い munepiさんコードを見ると派生のパラメータ渡しがわかるかなと
 - review-techbooster: 3.0化。@mhidaka への技術支援が必要か
 - samples/syntax-bookなどのテスト用ドキュメント
 
