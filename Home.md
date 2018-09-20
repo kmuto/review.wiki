@@ -38,3 +38,4 @@
 
 ### Re:VIEW templates（Re:VIEW向けテンプレート）
 * [TechBoosterで利用しているRe:VIEWのテンプレート](https://github.com/TechBooster/ReVIEW-Template)
+* [Think ITで利用しているRe:VIEWのテンプレート（パッケージ）](https://github.com/thinkitcojp/tibooks-maker)
