@@ -4,7 +4,9 @@
 
 * 日時: 9/20 19:00-
 * 場所: インプレス会議室
-* 参加者: suzuki, kmuto
+* 参加者: suzuki, kmuto, vvakame, munepi,kdmsnr, kuboaki, takahashim, yyamane
+
+k0miya,mhidaka
 
 ## 重点アジェンダ
 
@@ -14,13 +16,18 @@
 - Re:VIEW 3.0に関係するTeXスタイルまわり
 - post 3.0
 
+- やまねさん相談ごと
+
 ## リリースについて
 - スケジュール
   - ベータ #1107
-  - リリース
+  - リリース 10月末？ 11頭? 12月冬コミはあまり気にしなくてよいがあまりひっぱりたくもない
 
 - 実装すべき機能
   - TeX: geometryにrevertかLayoutか #1090 #912 , PR #1076
+    jsbook+geometryでもいいじゃんという気がする。magを使うオプションを使うほうが悪い
+    Layout for jsbook自体はいいのではという感じだけどノド指定がないのでそれは入れてほしい
+    (派生クラスファイルを作る？？)
   - review-init: ネットワーク取り込み #1102 #812 , PR #1105
   - ファイルのライセンス #1093
   - TeX: 全面表紙の実装 #1064
