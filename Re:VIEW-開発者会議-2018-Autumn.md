@@ -2,7 +2,7 @@
 
 - https://connpass.com/event/100084/
 
-* 日時: 9/20 19:00-
+* 日時: 9/20 19:00-21:20
 * 場所: インプレス会議室
 * 参加者: suzuki, kmuto, vvakame, munepi,kdmsnr, kuboaki, takahashim, yyamane, k0miya, mhidaka
 
