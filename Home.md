@@ -28,6 +28,8 @@
 * [AtomのRe:VIEWサポート](https://atom.io/packages/language-review)
 * [Visual Studio Code拡張(vscode-language-review)](https://github.com/atsushieno/vscode-language-review/blob/master/README.md)
 * [Visual Studio Code拡張(ya-language-review)](https://github.com/erukiti/ya-language-review)
+* [Vim syntax and helpers for ReVIEW text format](https://github.com/moro/vim-review)
+* [Vim syntax for Re:VIEW](https://github.com/tokorom/vim-review)
 * [Dockerイメージ](https://hub.docker.com/r/vvakame/review/)、[WindowsでDocker+Re:VIEWを使う](https://github.com/vvakame/docker-review/blob/master/doc/windows-review.md)
 * [Markdown into Re:VIEW](https://github.com/takahashim/md2review)
 * [Sphinx to Re:VIEW](https://github.com/shirou/sphinxcontrib-reviewbuilder)
