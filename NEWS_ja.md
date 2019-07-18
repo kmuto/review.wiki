@@ -1,1 +1,1 @@
-https://github.com/kmuto/review/blob/master/doc/NEWS.ja.md
+https://github.com/kmuto/review/blob/master/NEWS.ja.md
